@@ -28,6 +28,9 @@ const send = (method, params = {}) => new Promise((res) => { const id = ++seq; s
 const ev = async (expression) => { const r = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true }); return r.result?.exceptionDetails ? "EXC:" + JSON.stringify(r.result.exceptionDetails).slice(0, 300) : r.result?.result?.value; };
 const shot = async (file) => { const r = await send("Page.captureScreenshot", { format: "png" }); fs.writeFileSync(HERE + file, Buffer.from(r.result.data, "base64")); };
 await send("Page.enable"); await send("Runtime.enable");
+// A cold profile would otherwise wait for remote stylesheets before it can run the page script.
+await send("Network.enable");
+await send("Network.setBlockedURLs", { urls: ["https://fonts.googleapis.com/*", "https://fonts.gstatic.com/*"] });
 await send("Emulation.setDeviceMetricsOverride", { width: 1300, height: 900, deviceScaleFactor: 1, mobile: false });
 // tap a hidden icon the way a visitor would: scroll it into view, then click it
 const tap = async (egg) => { await ev(`document.querySelector('.egg-pin[data-egg="${egg}"]').scrollIntoView({ block: "center" })`); await sleep(250); return ev(`document.querySelector('.egg-pin[data-egg="${egg}"]').click()`); };

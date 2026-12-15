@@ -175,6 +175,7 @@ T("kraven", "Kraven the Hunter (film)", "movie", "ssu", 60)
 
 T("into-spider-verse", "Spider-Man: Into the Spider-Verse", "movie", "spiderverse", 10, anim=True)
 T("across-spider-verse", "Spider-Man: Across the Spider-Verse", "movie", "spiderverse", 20, anim=True)
+T("beyond-spider-verse", "Spider-Man: Beyond the Spider-Verse", "movie", "spiderverse", 30, anim=True)
 
 T("spider-man-2002", "Spider-Man (2002 film)", "movie", "raimi", 10)
 T("spider-man-2", "Spider-Man 2", "movie", "raimi", 20)
@@ -344,9 +345,12 @@ S("resistance", "Star Wars Resistance", "series", 33.9, "34 ABY", anim=True)
 S("force-awakens", "Star Wars: The Force Awakens", "movie", 34, "34 ABY")
 S("last-jedi", "Star Wars: The Last Jedi", "movie", 34.1, "34 ABY")
 S("rise-skywalker", "Star Wars: The Rise of Skywalker", "movie", 35, "35 ABY")
+S("starfighter", "Star Wars: Starfighter", "movie", 40, "c. 40 ABY")
 
 T("clone-wars-2003", "Star Wars: Clone Wars (2003 TV series)", "series", "sw-legends", 10, "Legends", "传说", anim=True)
 T("visions", "Star Wars: Visions", "series", "sw-legends", 20, "Non-canon", "非正史", anim=True)
+T("ninth-jedi", "Star Wars: Visions Presents", "series", "sw-legends", 30, "Non-canon", "非正史", anim=True,
+  en="Star Wars: Visions Presents – The Ninth Jedi")
 
 
 # ---------------------------------------------------------------- franchises added in v4
@@ -395,11 +399,12 @@ SEQ("monsterverse", [
     ("kotm", "Godzilla: King of the Monsters (2019 film)", "movie", "2019"),
     ("gvk", "Godzilla vs. Kong", "movie", "2024"),
     ("gxk", "Godzilla x Kong: The New Empire", "movie", "2027"),
+    ("gxk-supernova", "Godzilla x Kong: Supernova", "movie"),
 ])
 # standalone stories, ordered by when each is set
 SEQ("gz-reiwa", [
     ("minus-one", "Godzilla Minus One", "movie", "1945–1947"),
-    ("minus-zero", "Godzilla Minus Zero", "movie", "After 1947", "1947年后"),
+    ("minus-zero", "Godzilla Minus Zero", "movie", "1949", "1949年"),
     ("shin-godzilla", "Shin Godzilla", "movie", "Present day", "当代"),
     ("singular-point", "Godzilla Singular Point", "series", "2030", None, True),
     ("planet-of-monsters", "Godzilla: Planet of the Monsters", "movie", *FAR, True),
@@ -473,7 +478,7 @@ SEQ("dune-legendary", [
     ("dune-prophecy", "Dune: Prophecy", "series", "10,000 years earlier", "一万年前"),
     ("dune-2021", "Dune (2021 film)", "movie", "10191 AG", "公会纪元10191年"),
     ("dune-part-two", "Dune: Part Two", "movie", "10191 AG", "公会纪元10191年"),
-    ("dune-part-three", "Dune: Part Three", "movie", "Nearly 20 years later", "近二十年后"),
+    ("dune-part-three", "Dune: Part Three", "movie", "17 years later", "17年后"),
 ])
 SEQ("dune-other", [
     ("dune-1984", "Dune (1984 film)", "movie", "10191 AG", "公会纪元10191年"),

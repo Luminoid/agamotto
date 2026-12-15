@@ -31,6 +31,7 @@ ZH = {
     # Sony & other Marvel
     "madame-web": "蜘蛛夫人：超感觉醒", "venom": "毒液：致命守护者", "venom-carnage": "毒液2",
     "morbius": "莫比亚斯：暗夜博士", "venom-last-dance": "毒液：最后一舞", "kraven": "猎人克莱文",
+    "beyond-spider-verse": "蜘蛛侠：超越宇宙",
     "into-spider-verse": "蜘蛛侠：平行宇宙", "across-spider-verse": "蜘蛛侠：纵横宇宙",
     "spider-man-2002": "蜘蛛侠", "spider-man-2": "蜘蛛侠2", "spider-man-3": "蜘蛛侠3",
     "amazing-spider-man": "超凡蜘蛛侠", "amazing-spider-man-2": "超凡蜘蛛侠2",
@@ -88,5 +89,7 @@ ZH = {
     "mando-grogu": "曼达洛人与格罗古", "ahsoka": "阿索卡", "resistance": "星球大战：抵抗组织",
     "force-awakens": "星球大战7：原力觉醒", "last-jedi": "星球大战8：最后的绝地武士",
     "rise-skywalker": "星球大战9：天行者崛起", "clone-wars-2003": "星球大战：克隆战争",
-    "visions": "星球大战：幻境",
+    "starfighter": "星球大战：星际战机",
+    "visions": "星球大战：幻境", "ninth-jedi": "星球大战：幻境 第九个绝地武士",
+    "gxk-supernova": "哥斯拉大战金刚3：超新星之战",
 }

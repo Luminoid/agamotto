@@ -1,4 +1,4 @@
-"""template.html + data_enriched.json -> the site (site/index.html, 404.html, _headers, robots.txt, sitemap.xml)
+"""template.html + data_enriched.json -> the site (site/index.html, sw.js, 404.html, _headers, robots.txt, sitemap.xml)
 and artifact.html (the head-less fragment for the claude.ai preview)."""
 import base64, hashlib, html as htmllib, json, os, re, urllib.parse
 
@@ -62,7 +62,8 @@ site_html = html.replace("__CARD_DIR__", "posters")
 # fragment. The site gets a full document; without the charset meta a plain server's "text/html" decodes as
 # windows-1252 and every Chinese string turns to mojibake. An artifact version holds at most 511 files, too few for
 # both poster sets, so the preview's cards use the full posters too.
-open(os.path.join(HERE, "artifact.html"), "w").write(html.replace("__CARD_DIR__", "posters/full"))
+site_only, = re.findall(r"  // Site only\n.*?  // End site only\n", html, re.S)
+open(os.path.join(HERE, "artifact.html"), "w").write(html.replace(site_only, "").replace("__CARD_DIR__", "posters/full"))
 html = site_html
 
 # ---------------------------------------------------------------- the full document
@@ -123,6 +124,8 @@ page = f"""<!doctype html>
 """
 out = os.path.join(SITE, "index.html")
 open(out, "w").write(page)
+worker = open(os.path.join(HERE, "sw.js")).read().replace("__POSTER_V__", poster_v)
+open(os.path.join(SITE, "sw.js"), "w").write(worker)
 
 # ---------------------------------------------------------------- Cloudflare Pages files
 scripts = re.findall(r"<script>(.*?)</script>", page, re.S)
@@ -131,6 +134,7 @@ script_hash = base64.b64encode(hashlib.sha256(scripts[0].encode()).digest()).dec
 CSP = "; ".join([
     "default-src 'self'",
     f"script-src 'sha256-{script_hash}'",
+    "worker-src 'self'",
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",  # the inline <style> and style attributes
     "font-src https://fonts.gstatic.com",
     "img-src 'self'",
@@ -150,6 +154,12 @@ headers = f"""# Written by pipeline/build.py on every build: the CSP carries the
   Strict-Transport-Security: max-age=63072000; includeSubDomains
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Cross-Origin-Opener-Policy: same-origin
+
+# Only the worker needs to fetch the catalog and posters. The page keeps connect-src 'none'.
+/sw.js
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; connect-src 'self'
+  Cache-Control: no-cache
 
 # poster URLs carry a version (?v=), so browsers may keep them for a year
 /posters/*
@@ -193,5 +203,5 @@ a { color: var(--fg); font-weight: 600; text-underline-offset: 3px; }
 </html>
 """)
 missing = [n for n in ICONS if not os.path.exists(os.path.join(SITE, n))]
-print(f"wrote {out}: {len(page.encode()) / 1024:.0f} KB, {len(data['titles'])} titles, plus 404.html, _headers, robots.txt, "
+print(f"wrote {out}: {len(page.encode()) / 1024:.0f} KB, {len(data['titles'])} titles, plus sw.js, 404.html, _headers, robots.txt, "
       f"sitemap.xml and the artifact fragment" + (f"; missing icons (run make icons): {', '.join(missing)}" if missing else ""))

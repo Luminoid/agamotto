@@ -4,7 +4,7 @@
    "c": 92,
    "cn": 39,
    "cert": false,
-   "a": 51,
+   "a": 50,
    "name": "Eyes of Wakanda",
    "year": "2025",
    "seasons": 1
@@ -14,7 +14,7 @@
     "c": 92,
     "cn": 39,
     "cert": true,
-    "a": 51,
+    "a": 50,
     "name": "Season 1",
     "year": "2025",
     "seasons": null
@@ -24,7 +24,7 @@
  "captain-america-tfa": {
   "main": {
    "c": 80,
-   "cn": 274,
+   "cn": 277,
    "cert": true,
    "a": 75,
    "name": "Captain America: The First Avenger",
@@ -36,7 +36,7 @@
  "captain-marvel": {
   "main": {
    "c": 79,
-   "cn": 545,
+   "cn": 544,
    "cert": true,
    "a": 45,
    "name": "Captain Marvel",
@@ -48,7 +48,7 @@
  "iron-man": {
   "main": {
    "c": 94,
-   "cn": 278,
+   "cn": 277,
    "cert": true,
    "a": 91,
    "name": "Iron Man",
@@ -60,7 +60,7 @@
  "iron-man-2": {
   "main": {
    "c": 72,
-   "cn": 301,
+   "cn": 300,
    "cert": true,
    "a": 71,
    "name": "Iron Man 2",
@@ -72,7 +72,7 @@
  "incredible-hulk": {
   "main": {
    "c": 68,
-   "cn": 238,
+   "cn": 237,
    "cert": false,
    "a": 69,
    "name": "The Incredible Hulk",
@@ -84,7 +84,7 @@
  "thor": {
   "main": {
    "c": 77,
-   "cn": 294,
+   "cn": 295,
    "cert": true,
    "a": 76,
    "name": "Thor",
@@ -96,7 +96,7 @@
  "avengers": {
   "main": {
    "c": 91,
-   "cn": 364,
+   "cn": 365,
    "cert": true,
    "a": 91,
    "name": "Marvel's the Avengers",
@@ -108,7 +108,7 @@
  "iron-man-3": {
   "main": {
    "c": 79,
-   "cn": 327,
+   "cn": 328,
    "cert": true,
    "a": 78,
    "name": "Iron Man 3",
@@ -132,7 +132,7 @@
  "winter-soldier": {
   "main": {
    "c": 90,
-   "cn": 310,
+   "cn": 311,
    "cert": true,
    "a": 92,
    "name": "Captain America: The Winter Soldier (2014)",
@@ -144,7 +144,7 @@
  "gotg": {
   "main": {
    "c": 91,
-   "cn": 339,
+   "cn": 340,
    "cert": true,
    "a": 92,
    "name": "Guardians of the Galaxy",
@@ -156,7 +156,7 @@
  "gotg-2": {
   "main": {
    "c": 85,
-   "cn": 422,
+   "cn": 421,
    "cert": true,
    "a": 87,
    "name": "Guardians of the Galaxy Vol. 2",
@@ -168,7 +168,7 @@
  "age-of-ultron": {
   "main": {
    "c": 75,
-   "cn": 374,
+   "cn": 375,
    "cert": true,
    "a": 82,
    "name": "Avengers: Age of Ultron",
@@ -192,7 +192,7 @@
  "civil-war": {
   "main": {
    "c": 90,
-   "cn": 433,
+   "cn": 434,
    "cert": true,
    "a": 89,
    "name": "Captain America: Civil War",
@@ -204,7 +204,7 @@
  "black-widow": {
   "main": {
    "c": 79,
-   "cn": 463,
+   "cn": 462,
    "cert": true,
    "a": 91,
    "name": "Black Widow (2021)",
@@ -216,7 +216,7 @@
  "black-panther": {
   "main": {
    "c": 96,
-   "cn": 527,
+   "cn": 526,
    "cert": true,
    "a": 79,
    "name": "Black Panther (2018)",
@@ -264,7 +264,7 @@
  "ant-man-wasp": {
   "main": {
    "c": 87,
-   "cn": 446,
+   "cn": 445,
    "cert": true,
    "a": 78,
    "name": "Ant-Man and The Wasp",
@@ -299,8 +299,8 @@
  },
  "loki": {
   "main": {
-   "c": 87,
-   "cn": 226,
+   "c": 86,
+   "cn": 227,
    "cert": false,
    "a": 87,
    "name": "Loki",
@@ -318,8 +318,8 @@
     "seasons": null
    },
    "2": {
-    "c": 82,
-    "cn": 179,
+    "c": 81,
+    "cn": 180,
     "cert": true,
     "a": 83,
     "name": "Season 2",
@@ -352,7 +352,7 @@
     "c": 88,
     "cn": 32,
     "cert": false,
-    "a": 62,
+    "a": 61,
     "name": "Season 2",
     "year": "2023",
     "seasons": null
@@ -373,7 +373,7 @@
    "c": 66,
    "cn": 35,
    "cert": false,
-   "a": 67,
+   "a": 66,
    "name": "Marvel Zombies",
    "year": "2025",
    "seasons": 1
@@ -383,7 +383,7 @@
     "c": 66,
     "cn": 35,
     "cert": false,
-    "a": 67,
+    "a": 66,
     "name": "Season 1",
     "year": "2025",
     "seasons": null
@@ -461,7 +461,7 @@
  "far-from-home": {
   "main": {
    "c": 91,
-   "cn": 454,
+   "cn": 453,
    "cert": true,
    "a": 95,
    "name": "Spider-Man: Far From Home",
@@ -619,7 +619,7 @@
  "love-and-thunder": {
   "main": {
    "c": 64,
-   "cn": 448,
+   "cn": 449,
    "cert": false,
    "a": 76,
    "name": "Thor: Love and Thunder",
@@ -746,8 +746,8 @@
  },
  "born-again": {
   "main": {
-   "c": 86,
-   "cn": 195,
+   "c": 87,
+   "cn": 196,
    "cert": false,
    "a": 82,
    "name": "Daredevil: Born Again",
@@ -765,8 +765,8 @@
     "seasons": null
    },
    "2": {
-    "c": 86,
-    "cn": 134,
+    "c": 87,
+    "cn": 135,
     "cert": true,
     "a": 85,
     "name": "Season 2",
@@ -777,8 +777,8 @@
  },
  "ironheart": {
   "main": {
-   "c": 76,
-   "cn": 93,
+   "c": 77,
+   "cn": 92,
    "cert": false,
    "a": 46,
    "name": "Ironheart",
@@ -787,8 +787,8 @@
   },
   "seasons": {
    "1": {
-    "c": 76,
-    "cn": 131,
+    "c": 77,
+    "cn": 130,
     "cert": true,
     "a": 46,
     "name": "Season 1",
@@ -846,7 +846,7 @@
  "punisher-one-last-kill": {
   "main": {
    "c": 73,
-   "cn": 74,
+   "cn": 75,
    "cert": true,
    "a": 78,
    "name": "The Punisher: One Last Kill",
@@ -870,7 +870,7 @@
  "brand-new-day": {
   "main": {
    "c": 90,
-   "cn": 437,
+   "cn": 441,
    "cert": true,
    "a": 97,
    "name": "Spider-Man: Brand New Day",
@@ -881,21 +881,21 @@
  },
  "visionquest": {
   "main": {
-   "c": null,
-   "cn": 0,
+   "c": 86,
+   "cn": 81,
    "cert": false,
-   "a": null,
+   "a": 84,
    "name": "VisionQuest",
    "year": "2026",
    "seasons": 1
   },
   "seasons": {
    "1": {
-    "c": null,
-    "cn": 0,
-    "cert": false,
-    "a": null,
-    "name": "Season 1",
+    "c": 86,
+    "cn": 134,
+    "cert": true,
+    "a": 84,
+    "name": "Limited Series",
     "year": "2026",
     "seasons": null
    }
@@ -1065,7 +1065,7 @@
    "c": 83,
    "cn": 210,
    "cert": false,
-   "a": 80,
+   "a": 79,
    "name": "Marvel - Jessica Jones",
    "year": "2015",
    "seasons": 3
@@ -1093,7 +1093,7 @@
     "c": 73,
     "cn": 40,
     "cert": false,
-    "a": 75,
+    "a": 74,
     "name": "Season 3",
     "year": "2019",
     "seasons": null
@@ -1103,7 +1103,7 @@
  "luke-cage": {
   "main": {
    "c": 88,
-   "cn": 135,
+   "cn": 136,
    "cert": false,
    "a": 71,
    "name": "Marvel's Luke Cage",
@@ -1113,9 +1113,9 @@
   "seasons": {
    "1": {
     "c": 90,
-    "cn": 72,
+    "cn": 73,
     "cert": true,
-    "a": 70,
+    "a": 69,
     "name": "Season 1",
     "year": "2016",
     "seasons": null
@@ -1405,7 +1405,7 @@
  "into-spider-verse": {
   "main": {
    "c": 97,
-   "cn": 398,
+   "cn": 397,
    "cert": true,
    "a": 93,
    "name": "Spider-Man: Into the Spider-Verse",
@@ -1417,7 +1417,7 @@
  "across-spider-verse": {
   "main": {
    "c": 95,
-   "cn": 399,
+   "cn": 398,
    "cert": true,
    "a": 95,
    "name": "Spider-Man: Across the Spider-Verse",
@@ -1441,7 +1441,7 @@
  "spider-man-2": {
   "main": {
    "c": 93,
-   "cn": 276,
+   "cn": 274,
    "cert": true,
    "a": 82,
    "name": "Spider-Man 2",
@@ -1453,7 +1453,7 @@
  "spider-man-3": {
   "main": {
    "c": 62,
-   "cn": 261,
+   "cn": 260,
    "cert": false,
    "a": 51,
    "name": "Spider-Man 3",
@@ -1476,8 +1476,8 @@
  },
  "amazing-spider-man-2": {
   "main": {
-   "c": 50,
-   "cn": 317,
+   "c": 51,
+   "cn": 318,
    "cert": false,
    "a": 64,
    "name": "The Amazing Spider-Man 2",
@@ -1500,8 +1500,8 @@
  },
  "blade-2": {
   "main": {
-   "c": 57,
-   "cn": 149,
+   "c": 56,
+   "cn": 147,
    "cert": false,
    "a": 68,
    "name": "Blade II",
@@ -1513,7 +1513,7 @@
  "blade-trinity": {
   "main": {
    "c": 24,
-   "cn": 163,
+   "cn": 161,
    "cert": false,
    "a": 58,
    "name": "Blade: Trinity",
@@ -1525,9 +1525,9 @@
  "spider-noir": {
   "main": {
    "c": 92,
-   "cn": 114,
+   "cn": 117,
    "cert": false,
-   "a": 90,
+   "a": 89,
    "name": "Spider-Noir",
    "year": "2026",
    "seasons": 1
@@ -1535,9 +1535,9 @@
   "seasons": {
    "1": {
     "c": 92,
-    "cn": 114,
+    "cn": 117,
     "cert": true,
-    "a": 90,
+    "a": 89,
     "name": "Season 1",
     "year": "2026",
     "seasons": null
@@ -1546,8 +1546,8 @@
  },
  "daredevil-2003": {
   "main": {
-   "c": 42,
-   "cn": 229,
+   "c": 43,
+   "cn": 228,
    "cert": false,
    "a": 35,
    "name": "Daredevil",
@@ -1559,7 +1559,7 @@
  "hulk-2003": {
   "main": {
    "c": 63,
-   "cn": 237,
+   "cn": 235,
    "cert": false,
    "a": 29,
    "name": "Hulk",
@@ -1571,7 +1571,7 @@
  "punisher-2004": {
   "main": {
    "c": 30,
-   "cn": 169,
+   "cn": 165,
    "cert": false,
    "a": 63,
    "name": "The Punisher",
@@ -1583,7 +1583,7 @@
  "elektra": {
   "main": {
    "c": 11,
-   "cn": 164,
+   "cn": 163,
    "cert": false,
    "a": 29,
    "name": "Elektra",
@@ -1595,7 +1595,7 @@
  "fantastic-four-2005": {
   "main": {
    "c": 28,
-   "cn": 217,
+   "cn": 214,
    "cert": false,
    "a": 45,
    "name": "Fantastic Four",
@@ -1618,8 +1618,8 @@
  },
  "silver-surfer": {
   "main": {
-   "c": 38,
-   "cn": 173,
+   "c": 37,
+   "cn": 172,
    "cert": false,
    "a": 51,
    "name": "Fantastic Four: Rise of the Silver Surfer",
@@ -1655,7 +1655,7 @@
  "fantastic-four-2015": {
   "main": {
    "c": 9,
-   "cn": 263,
+   "cn": 264,
    "cert": false,
    "a": 18,
    "name": "Fantastic Four (2015)",
@@ -1691,7 +1691,7 @@
  "origins-wolverine": {
   "main": {
    "c": 37,
-   "cn": 255,
+   "cn": 251,
    "cert": false,
    "a": 58,
    "name": "X-Men Origins: Wolverine",
@@ -1739,7 +1739,7 @@
  "x-men-2000": {
   "main": {
    "c": 82,
-   "cn": 176,
+   "cn": 175,
    "cert": true,
    "a": 83,
    "name": "X-Men",
@@ -1751,7 +1751,7 @@
  "x2": {
   "main": {
    "c": 85,
-   "cn": 249,
+   "cn": 248,
    "cert": true,
    "a": 85,
    "name": "X2",
@@ -1763,7 +1763,7 @@
  "last-stand": {
   "main": {
    "c": 56,
-   "cn": 235,
+   "cn": 234,
    "cert": false,
    "a": 61,
    "name": "X-Men: The Last Stand",
@@ -1853,7 +1853,7 @@
     "c": 100,
     "cn": 6,
     "cert": false,
-    "a": 89,
+    "a": 90,
     "name": "Season 3",
     "year": "1994",
     "seasons": null
@@ -1862,7 +1862,7 @@
     "c": null,
     "cn": 3,
     "cert": false,
-    "a": 85,
+    "a": 86,
     "name": "Season 4",
     "year": "1995",
     "seasons": null
@@ -1881,7 +1881,7 @@
  "x-men-97": {
   "main": {
    "c": 98,
-   "cn": 115,
+   "cn": 119,
    "cert": false,
    "a": 84,
    "name": "X-Men '97",
@@ -1899,8 +1899,8 @@
     "seasons": null
    },
    "2": {
-    "c": 97,
-    "cn": 39,
+    "c": 98,
+    "cn": 43,
     "cert": false,
     "a": 76,
     "name": "Season 2",
@@ -2076,7 +2076,7 @@
  "superman-2025": {
   "main": {
    "c": 83,
-   "cn": 509,
+   "cn": 508,
    "cert": true,
    "a": 90,
    "name": "Superman (2025)",
@@ -2119,9 +2119,9 @@
  "supergirl-2026": {
   "main": {
    "c": 52,
-   "cn": 380,
+   "cn": 383,
    "cert": false,
-   "a": 72,
+   "a": 71,
    "name": "Supergirl (2026)",
    "year": "2026",
    "seasons": null
@@ -2130,20 +2130,20 @@
  },
  "lanterns": {
   "main": {
-   "c": 91,
-   "cn": 85,
+   "c": 92,
+   "cn": 91,
    "cert": false,
-   "a": 69,
+   "a": 68,
    "name": "Lanterns",
    "year": "2026",
    "seasons": 1
   },
   "seasons": {
    "1": {
-    "c": 91,
-    "cn": 159,
+    "c": 92,
+    "cn": 168,
     "cert": true,
-    "a": 69,
+    "a": 68,
     "name": "Season 1",
     "year": "2026",
     "seasons": null
@@ -2152,10 +2152,10 @@
  },
  "clayface": {
   "main": {
-   "c": null,
-   "cn": 0,
-   "cert": false,
-   "a": null,
+   "c": 77,
+   "cn": 235,
+   "cert": true,
+   "a": 94,
    "name": "Clayface",
    "year": "2026",
    "seasons": null
@@ -2165,7 +2165,7 @@
  "wonder-woman": {
   "main": {
    "c": 93,
-   "cn": 476,
+   "cn": 475,
    "cert": true,
    "a": 83,
    "name": "Wonder Woman (2017)",
@@ -2248,8 +2248,8 @@
  },
  "aquaman": {
   "main": {
-   "c": 66,
-   "cn": 412,
+   "c": 65,
+   "cn": 411,
    "cert": false,
    "a": 72,
    "name": "Aquaman (2018)",
@@ -2391,7 +2391,7 @@
  "batman-begins": {
   "main": {
    "c": 85,
-   "cn": 285,
+   "cn": 283,
    "cert": true,
    "a": 94,
    "name": "Batman Begins",
@@ -2403,7 +2403,7 @@
  "dark-knight": {
   "main": {
    "c": 94,
-   "cn": 339,
+   "cn": 337,
    "cert": true,
    "a": 94,
    "name": "The Dark Knight",
@@ -2415,7 +2415,7 @@
  "dark-knight-rises": {
   "main": {
    "c": 87,
-   "cn": 377,
+   "cn": 376,
    "cert": true,
    "a": 90,
    "name": "The Dark Knight Rises",
@@ -2427,7 +2427,7 @@
  "joker": {
   "main": {
    "c": 68,
-   "cn": 600,
+   "cn": 599,
    "cert": false,
    "a": 89,
    "name": "Joker (2019)",
@@ -2439,7 +2439,7 @@
  "joker-2": {
   "main": {
    "c": 31,
-   "cn": 374,
+   "cn": 373,
    "cert": false,
    "a": 31,
    "name": "Joker: Folie à Deux",
@@ -2462,8 +2462,8 @@
  },
  "batman-returns": {
   "main": {
-   "c": 81,
-   "cn": 95,
+   "c": 82,
+   "cn": 93,
    "cert": true,
    "a": 73,
    "name": "Batman Returns",
@@ -2474,8 +2474,8 @@
  },
  "batman-forever": {
   "main": {
-   "c": 41,
-   "cn": 73,
+   "c": 43,
+   "cn": 70,
    "cert": false,
    "a": 33,
    "name": "Batman Forever",
@@ -2486,8 +2486,8 @@
  },
  "batman-robin": {
   "main": {
-   "c": 11,
-   "cn": 96,
+   "c": 12,
+   "cn": 94,
    "cert": false,
    "a": 16,
    "name": "Batman & Robin",
@@ -2535,7 +2535,7 @@
  "supergirl-1984": {
   "main": {
    "c": 19,
-   "cn": 134,
+   "cn": 135,
    "cert": false,
    "a": 26,
    "name": "Supergirl",
@@ -2686,7 +2686,7 @@
     "c": 85,
     "cn": 272,
     "cert": false,
-    "a": 64,
+    "a": 63,
     "name": "Season 3",
     "year": "2016",
     "seasons": null
@@ -2704,7 +2704,7 @@
     "c": 94,
     "cn": 294,
     "cert": true,
-    "a": 52,
+    "a": 51,
     "name": "Season 5",
     "year": "2018",
     "seasons": null
@@ -2722,7 +2722,7 @@
     "c": 95,
     "cn": 25,
     "cert": false,
-    "a": 30,
+    "a": 29,
     "name": "Season 7",
     "year": "2021",
     "seasons": null
@@ -3079,8 +3079,8 @@
  },
  "mask-of-phantasm": {
   "main": {
-   "c": 83,
-   "cn": 58,
+   "c": 82,
+   "cn": 57,
    "cert": true,
    "a": 88,
    "name": "Batman: Mask of the Phantasm",
@@ -3205,7 +3205,7 @@
    "c": 86,
    "cn": 20,
    "cert": false,
-   "a": 84,
+   "a": 85,
    "name": "Lois & Clark: The New Adventures of Superman",
    "year": "1993",
    "seasons": 4
@@ -3215,7 +3215,7 @@
     "c": 93,
     "cn": 15,
     "cert": false,
-    "a": 85,
+    "a": 86,
     "name": "Season 1",
     "year": "1993",
     "seasons": null
@@ -3224,7 +3224,7 @@
     "c": 80,
     "cn": 5,
     "cert": false,
-    "a": 85,
+    "a": 86,
     "name": "Season 2",
     "year": "1994",
     "seasons": null
@@ -3242,7 +3242,7 @@
     "c": null,
     "cn": 0,
     "cert": false,
-    "a": 81,
+    "a": 82,
     "name": "Season 4",
     "year": "1996",
     "seasons": null
@@ -3318,7 +3318,7 @@
     "c": 40,
     "cn": 5,
     "cert": false,
-    "a": 53,
+    "a": 54,
     "name": "Season 7",
     "year": "2007",
     "seasons": null
@@ -3327,7 +3327,7 @@
     "c": 83,
     "cn": 6,
     "cert": false,
-    "a": 56,
+    "a": 57,
     "name": "Season 8",
     "year": "2008",
     "seasons": null
@@ -3336,7 +3336,7 @@
     "c": 100,
     "cn": 8,
     "cert": false,
-    "a": 64,
+    "a": 65,
     "name": "Season 9",
     "year": "2009",
     "seasons": null
@@ -3365,7 +3365,7 @@
   "seasons": {
    "1": {
     "c": 76,
-    "cn": 613,
+    "cn": 612,
     "cert": true,
     "a": 75,
     "name": "Season 1",
@@ -3374,7 +3374,7 @@
    },
    "2": {
     "c": 74,
-    "cn": 327,
+    "cn": 325,
     "cert": true,
     "a": 72,
     "name": "Season 2",
@@ -3470,7 +3470,7 @@
     "c": 94,
     "cn": 16,
     "cert": false,
-    "a": 72,
+    "a": 71,
     "name": "Season 6",
     "year": "2021",
     "seasons": null
@@ -3679,7 +3679,7 @@
     "c": 83,
     "cn": 6,
     "cert": false,
-    "a": 77,
+    "a": 78,
     "name": "Season 2",
     "year": "2020",
     "seasons": null
@@ -3688,7 +3688,7 @@
     "c": null,
     "cn": 0,
     "cert": false,
-    "a": 86,
+    "a": 87,
     "name": "The Origin of Batman's Butler",
     "year": "2022",
     "seasons": null
@@ -3768,8 +3768,8 @@
  },
  "caped-crusader": {
   "main": {
-   "c": 93,
-   "cn": 97,
+   "c": 91,
+   "cn": 98,
    "cert": false,
    "a": 69,
    "name": "Batman: Caped Crusader",
@@ -3787,10 +3787,10 @@
     "seasons": null
    },
    "2": {
-    "c": 92,
-    "cn": 26,
+    "c": 89,
+    "cn": 27,
     "cert": false,
-    "a": 82,
+    "a": 81,
     "name": "Season 2",
     "year": "2026",
     "seasons": null
@@ -3799,8 +3799,8 @@
  },
  "batman-1966": {
   "main": {
-   "c": 80,
-   "cn": 35,
+   "c": 81,
+   "cn": 31,
    "cert": false,
    "a": 62,
    "name": "Batman",
@@ -3812,7 +3812,7 @@
  "watchmen": {
   "main": {
    "c": 64,
-   "cn": 304,
+   "cn": 301,
    "cert": false,
    "a": 71,
    "name": "Watchmen",
@@ -3824,7 +3824,7 @@
  "catwoman": {
   "main": {
    "c": 8,
-   "cn": 195,
+   "cn": 193,
    "cert": false,
    "a": 18,
    "name": "Catwoman",
@@ -3835,8 +3835,8 @@
  },
  "constantine": {
   "main": {
-   "c": 46,
-   "cn": 227,
+   "c": 47,
+   "cn": 223,
    "cert": false,
    "a": 72,
    "name": "Constantine",
@@ -3848,7 +3848,7 @@
  "green-lantern": {
   "main": {
    "c": 25,
-   "cn": 248,
+   "cn": 247,
    "cert": false,
    "a": 45,
    "name": "Green Lantern",
@@ -3860,7 +3860,7 @@
  "lego-batman": {
   "main": {
    "c": 89,
-   "cn": 314,
+   "cn": 315,
    "cert": true,
    "a": 81,
    "name": "The LEGO Batman Movie",
@@ -3992,7 +3992,7 @@
  "clone-wars-film": {
   "main": {
    "c": 18,
-   "cn": 171,
+   "cn": 168,
    "cert": false,
    "a": 41,
    "name": "Star Wars: The Clone Wars",
@@ -4034,7 +4034,7 @@
     "c": 100,
     "cn": 5,
     "cert": false,
-    "a": 93,
+    "a": 92,
     "name": "Season 3",
     "year": "2010",
     "seasons": null
@@ -4198,7 +4198,7 @@
  "solo": {
   "main": {
    "c": 69,
-   "cn": 489,
+   "cn": 488,
    "cert": false,
    "a": 63,
    "name": "Solo: A Star Wars Story",
@@ -4253,7 +4253,7 @@
     "c": 97,
     "cn": 213,
     "cert": true,
-    "a": 89,
+    "a": 90,
     "name": "Season 2",
     "year": "2025",
     "seasons": null
@@ -4324,11 +4324,11 @@
  "new-hope": {
   "main": {
    "c": 93,
-   "cn": 210,
+   "cn": 211,
    "cert": true,
    "a": 96,
    "name": "Star Wars: Episode IV - A New Hope",
-   "year": "1981",
+   "year": "1977",
    "seasons": null
   },
   "seasons": {}
@@ -4348,7 +4348,7 @@
  "jedi": {
   "main": {
    "c": 83,
-   "cn": 169,
+   "cn": 170,
    "cert": true,
    "a": 94,
    "name": "Star Wars: Episode VI - Return of the Jedi",
@@ -4444,7 +4444,7 @@
  "mando-grogu": {
   "main": {
    "c": 60,
-   "cn": 335,
+   "cn": 336,
    "cert": false,
    "a": 86,
    "name": "Star Wars: The Mandalorian and Grogu",
@@ -4509,7 +4509,7 @@
  "force-awakens": {
   "main": {
    "c": 93,
-   "cn": 447,
+   "cn": 448,
    "cert": true,
    "a": 84,
    "name": "Star Wars: The Force Awakens",
@@ -4587,7 +4587,7 @@
    "c": 98,
    "cn": 96,
    "cert": false,
-   "a": 61,
+   "a": 60,
    "name": "Star Wars: Visions",
    "year": "2021",
    "seasons": 3
@@ -4615,7 +4615,7 @@
     "c": 100,
     "cn": 20,
     "cert": false,
-    "a": 54,
+    "a": 53,
     "name": "Volume 3",
     "year": "2025",
     "seasons": null
@@ -4726,8 +4726,8 @@
  },
  "prometheus": {
   "main": {
-   "c": 73,
-   "cn": 311,
+   "c": 74,
+   "cn": 310,
    "cert": true,
    "a": 68,
    "name": "Prometheus (2012)",
@@ -4739,7 +4739,7 @@
  "covenant": {
   "main": {
    "c": 65,
-   "cn": 407,
+   "cn": 406,
    "cert": false,
    "a": 55,
    "name": "Alien: Covenant",
@@ -4773,7 +4773,7 @@
  "alien-1979": {
   "main": {
    "c": 93,
-   "cn": 211,
+   "cn": 210,
    "cert": true,
    "a": 94,
    "name": "Alien",
@@ -4797,7 +4797,7 @@
  "aliens": {
   "main": {
    "c": 93,
-   "cn": 172,
+   "cn": 173,
    "cert": true,
    "a": 94,
    "name": "Aliens",
@@ -4881,7 +4881,7 @@
  "predators": {
   "main": {
    "c": 66,
-   "cn": 201,
+   "cn": 200,
    "cert": false,
    "a": 52,
    "name": "Predators",
@@ -4916,8 +4916,8 @@
  },
  "avp": {
   "main": {
-   "c": 21,
-   "cn": 146,
+   "c": 22,
+   "cn": 143,
    "cert": false,
    "a": 39,
    "name": "Alien vs. Predator",
@@ -5032,7 +5032,7 @@
  "minus-one": {
   "main": {
    "c": 99,
-   "cn": 214,
+   "cn": 216,
    "cert": true,
    "a": 98,
    "name": "Godzilla Minus One",
@@ -5043,10 +5043,10 @@
  },
  "minus-zero": {
   "main": {
-   "c": 95,
-   "cn": 41,
-   "cert": false,
-   "a": null,
+   "c": 91,
+   "cn": 230,
+   "cert": true,
+   "a": 95,
    "name": "Godzilla Minus Zero",
    "year": "2026",
    "seasons": null
@@ -5070,7 +5070,7 @@
    "c": 56,
    "cn": 9,
    "cert": false,
-   "a": 66,
+   "a": 65,
    "name": "Godzilla Singular Point",
    "year": "2021",
    "seasons": 1
@@ -5080,7 +5080,7 @@
     "c": 56,
     "cn": 9,
     "cert": false,
-    "a": 66,
+    "a": 65,
     "name": "Season 1",
     "year": "2021",
     "seasons": null
@@ -5092,7 +5092,7 @@
    "c": 60,
    "cn": 5,
    "cert": false,
-   "a": 34,
+   "a": 33,
    "name": "Godzilla: City on the Edge of Battle",
    "year": "",
    "seasons": null
@@ -5113,8 +5113,8 @@
  },
  "godzilla-2000": {
   "main": {
-   "c": 57,
-   "cn": 68,
+   "c": 56,
+   "cn": 61,
    "cert": false,
    "a": 54,
    "name": "Godzilla 2000 (2000)",
@@ -5137,8 +5137,8 @@
  },
  "gmk": {
   "main": {
-   "c": 65,
-   "cn": 17,
+   "c": 63,
+   "cn": 16,
    "cert": false,
    "a": 79,
    "name": "Godzilla, Mothra, King Ghidorah: Giant Monsters All-Out Attack!",
@@ -5258,7 +5258,7 @@
  "godzilla-1954": {
   "main": {
    "c": 94,
-   "cn": 79,
+   "cn": 80,
    "cert": true,
    "a": 89,
    "name": "Godzilla",
@@ -5272,7 +5272,7 @@
    "c": 64,
    "cn": 11,
    "cert": false,
-   "a": 37,
+   "a": 36,
    "name": "Godzilla Raids Again",
    "year": "1959",
    "seasons": null
@@ -5368,7 +5368,7 @@
    "c": 67,
    "cn": 6,
    "cert": false,
-   "a": 49,
+   "a": 50,
    "name": "Godzilla vs. Gigan",
    "year": "",
    "seasons": null
@@ -5380,7 +5380,7 @@
    "c": 38,
    "cn": 8,
    "cert": false,
-   "a": 35,
+   "a": 36,
    "name": "Godzilla vs. Megalon",
    "year": "1973",
    "seasons": null
@@ -5404,7 +5404,7 @@
    "c": 43,
    "cn": 7,
    "cert": false,
-   "a": 61,
+   "a": 60,
    "name": "Terror of Mechagodzilla",
    "year": "",
    "seasons": null
@@ -5413,8 +5413,8 @@
  },
  "destroy-all-monsters": {
   "main": {
-   "c": 82,
-   "cn": 11,
+   "c": 78,
+   "cn": 9,
    "cert": false,
    "a": 65,
    "name": "Destroy All Monsters!",
@@ -5425,8 +5425,8 @@
  },
  "godzilla-1998": {
   "main": {
-   "c": 20,
-   "cn": 148,
+   "c": 19,
+   "cn": 146,
    "cert": false,
    "a": 28,
    "name": "Godzilla",
@@ -5450,7 +5450,7 @@
     "c": null,
     "cn": 1,
     "cert": false,
-    "a": 94,
+    "a": 95,
     "name": "Season 1",
     "year": "1998",
     "seasons": null
@@ -5469,7 +5469,7 @@
  "rise-apes": {
   "main": {
    "c": 82,
-   "cn": 269,
+   "cn": 268,
    "cert": true,
    "a": 77,
    "name": "Rise of the Planet of the Apes",
@@ -5481,7 +5481,7 @@
  "dawn-apes": {
   "main": {
    "c": 91,
-   "cn": 319,
+   "cn": 321,
    "cert": true,
    "a": 88,
    "name": "Dawn of the Planet of the Apes",
@@ -5516,8 +5516,8 @@
  },
  "escape-apes": {
   "main": {
-   "c": 75,
-   "cn": 28,
+   "c": 73,
+   "cn": 26,
    "cert": false,
    "a": 53,
    "name": "Escape From the Planet of the Apes",
@@ -5528,8 +5528,8 @@
  },
  "conquest-apes": {
   "main": {
-   "c": 52,
-   "cn": 23,
+   "c": 55,
+   "cn": 20,
    "cert": false,
    "a": 46,
    "name": "Conquest of the Planet of the Apes",
@@ -5540,8 +5540,8 @@
  },
  "battle-apes": {
   "main": {
-   "c": 33,
-   "cn": 27,
+   "c": 36,
+   "cn": 25,
    "cert": false,
    "a": 30,
    "name": "Battle for the Planet of the Apes",
@@ -5553,7 +5553,7 @@
  "apes-1968": {
   "main": {
    "c": 86,
-   "cn": 96,
+   "cn": 95,
    "cert": true,
    "a": 88,
    "name": "Planet of the Apes",
@@ -5564,8 +5564,8 @@
  },
  "beneath-apes": {
   "main": {
-   "c": 37,
-   "cn": 30,
+   "c": 35,
+   "cn": 31,
    "cert": false,
    "a": 38,
    "name": "Beneath the Planet of the Apes",
@@ -5645,7 +5645,7 @@
  "dune-part-two": {
   "main": {
    "c": 92,
-   "cn": 466,
+   "cn": 467,
    "cert": true,
    "a": 95,
    "name": "Dune: Part Two",
@@ -5656,9 +5656,9 @@
  },
  "dune-part-three": {
   "main": {
-   "c": null,
-   "cn": 0,
-   "cert": false,
+   "c": 79,
+   "cn": 169,
+   "cert": true,
    "a": null,
    "name": "Dune: Part Three",
    "year": "2026",
@@ -5683,8 +5683,8 @@
    "c": 80,
    "cn": 15,
    "cert": false,
-   "a": 71,
-   "name": "Children of Dune",
+   "a": 68,
+   "name": "Frank Herbert's Children of Dune",
    "year": "2003",
    "seasons": 1
   },
@@ -5693,7 +5693,7 @@
     "c": 80,
     "cn": 15,
     "cert": false,
-    "a": 71,
+    "a": 68,
     "name": "Season 1",
     "year": "2003",
     "seasons": null
@@ -5739,7 +5739,7 @@
  "hobbit-3": {
   "main": {
    "c": 59,
-   "cn": 265,
+   "cn": 266,
    "cert": false,
    "a": 74,
    "name": "The Hobbit: The Battle of the Five Armies",
@@ -5786,10 +5786,10 @@
  },
  "rings-of-power": {
   "main": {
-   "c": 84,
-   "cn": 558,
+   "c": 85,
+   "cn": 604,
    "cert": false,
-   "a": 48,
+   "a": 53,
    "name": "The Lord of the Rings: The Rings of Power",
    "year": "2022",
    "seasons": 3
@@ -5814,10 +5814,10 @@
     "seasons": null
    },
    "3": {
-    "c": null,
-    "cn": 0,
-    "cert": false,
-    "a": null,
+    "c": 87,
+    "cn": 88,
+    "cert": true,
+    "a": 64,
     "name": "Season 3",
     "year": "2026",
     "seasons": null
@@ -5863,7 +5863,7 @@
  "fantastic-beasts": {
   "main": {
    "c": 74,
-   "cn": 343,
+   "cn": 342,
    "cert": true,
    "a": 79,
    "name": "Fantastic Beasts and Where to Find Them",
@@ -5875,7 +5875,7 @@
  "crimes-grindelwald": {
   "main": {
    "c": 36,
-   "cn": 335,
+   "cn": 334,
    "cert": false,
    "a": 53,
    "name": "Fantastic Beasts: The Crimes of Grindelwald",
@@ -5899,7 +5899,7 @@
  "hp-1": {
   "main": {
    "c": 80,
-   "cn": 201,
+   "cn": 196,
    "cert": true,
    "a": 82,
    "name": "Harry Potter and the Sorcerer's Stone",
@@ -5911,7 +5911,7 @@
  "hp-2": {
   "main": {
    "c": 82,
-   "cn": 236,
+   "cn": 234,
    "cert": true,
    "a": 80,
    "name": "Harry Potter and the Chamber of Secrets",
@@ -5922,8 +5922,8 @@
  },
  "hp-3": {
   "main": {
-   "c": 90,
-   "cn": 263,
+   "c": 91,
+   "cn": 260,
    "cert": true,
    "a": 86,
    "name": "Harry Potter and the Prisoner of Azkaban",
@@ -5935,7 +5935,7 @@
  "hp-4": {
   "main": {
    "c": 88,
-   "cn": 258,
+   "cn": 257,
    "cert": true,
    "a": 74,
    "name": "Harry Potter and the Goblet of Fire",
@@ -5947,7 +5947,7 @@
  "hp-5": {
   "main": {
    "c": 78,
-   "cn": 257,
+   "cn": 255,
    "cert": true,
    "a": 81,
    "name": "Harry Potter and the Order of the Phoenix",
@@ -5959,7 +5959,7 @@
  "hp-6": {
   "main": {
    "c": 83,
-   "cn": 279,
+   "cn": 277,
    "cert": true,
    "a": 78,
    "name": "Harry Potter and the Half-Blood Prince",
@@ -5971,7 +5971,7 @@
  "hp-7": {
   "main": {
    "c": 77,
-   "cn": 287,
+   "cn": 286,
    "cert": true,
    "a": 85,
    "name": "Harry Potter and the Deathly Hallows: Part 1",
@@ -5983,7 +5983,7 @@
  "hp-8": {
   "main": {
    "c": 96,
-   "cn": 332,
+   "cn": 331,
    "cert": true,
    "a": 89,
    "name": "Harry Potter and the Deathly Hallows: Part 2",
@@ -6017,7 +6017,7 @@
  "house-of-the-dragon": {
   "main": {
    "c": 88,
-   "cn": 173,
+   "cn": 175,
    "cert": false,
    "a": 73,
    "name": "House of the Dragon",
@@ -6045,7 +6045,7 @@
    },
    "3": {
     "c": 91,
-    "cn": 174,
+    "cn": 176,
     "cert": true,
     "a": 65,
     "name": "Season 3",
@@ -6079,7 +6079,7 @@
  "game-of-thrones": {
   "main": {
    "c": 89,
-   "cn": 338,
+   "cn": 339,
    "cert": false,
    "a": 85,
    "name": "Game of Thrones",
@@ -6151,8 +6151,8 @@
     "seasons": null
    },
    "8": {
-    "c": 57,
-    "cn": 697,
+    "c": 58,
+    "cn": 698,
     "cert": false,
     "a": 30,
     "name": "Season 8",
@@ -6166,7 +6166,7 @@
    "c": 82,
    "cn": 17,
    "cert": false,
-   "a": 74,
+   "a": 73,
    "name": "Skull Island",
    "year": "2023",
    "seasons": 1
@@ -6176,7 +6176,7 @@
     "c": 82,
     "cn": 17,
     "cert": false,
-    "a": 74,
+    "a": 73,
     "name": "Season 1",
     "year": "2023",
     "seasons": null
@@ -6188,7 +6188,7 @@
    "c": 75,
    "cn": 8,
    "cert": false,
-   "a": 42,
+   "a": 41,
    "name": "Godzilla: Planet of the Monsters",
    "year": "2018",
    "seasons": null
@@ -6200,7 +6200,7 @@
    "c": null,
    "cn": 1,
    "cert": false,
-   "a": 89,
+   "a": 90,
    "name": "The Return of Godzilla",
    "year": "",
    "seasons": null
@@ -6209,8 +6209,8 @@
  },
  "kong-vs-godzilla": {
   "main": {
-   "c": 52,
-   "cn": 21,
+   "c": 55,
+   "cn": 20,
    "cert": false,
    "a": 56,
    "name": "King Kong vs. Godzilla",
@@ -6246,8 +6246,8 @@
    "c": null,
    "cn": 0,
    "cert": false,
-   "a": 73,
-   "name": "Dune",
+   "a": 72,
+   "name": "Frank Herbert's Dune",
    "year": "2000",
    "seasons": 1
   },
@@ -6256,11 +6256,69 @@
     "c": null,
     "cn": 4,
     "cert": false,
-    "a": 73,
+    "a": 72,
     "name": "Season 1",
     "year": "2000",
     "seasons": null
    }
   }
+ },
+ "beyond-spider-verse": {
+  "main": {
+   "c": null,
+   "cn": 0,
+   "cert": false,
+   "a": null,
+   "name": "Spider-Man: Beyond the Spider-Verse",
+   "year": "2027",
+   "seasons": null
+  },
+  "seasons": {}
+ },
+ "starfighter": {
+  "main": {
+   "c": null,
+   "cn": 0,
+   "cert": false,
+   "a": null,
+   "name": "Star Wars: Starfighter",
+   "year": "2027",
+   "seasons": null
+  },
+  "seasons": {}
+ },
+ "ninth-jedi": {
+  "main": {
+   "c": 92,
+   "cn": 24,
+   "cert": false,
+   "a": 75,
+   "name": "Star Wars: Visions Presents - The Ninth Jedi",
+   "year": "2026",
+   "seasons": 1
+  },
+  "seasons": {
+   "1": {
+    "c": 92,
+    "cn": 24,
+    "cert": false,
+    "a": 75,
+    "name": "Season 1",
+    "year": "2026",
+    "seasons": null
+   }
+  }
+ },
+ "gxk-supernova": {
+  "main": {
+   "c": null,
+   "cn": 0,
+   "cert": false,
+   "a": null,
+   "name": "Godzilla x Kong: Supernova",
+   "year": "2027",
+   "seasons": null
+  },
+  "seasons": {}
  }
 }

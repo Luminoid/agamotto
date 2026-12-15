@@ -44,6 +44,10 @@ const view = `JSON.stringify({ hash: location.hash, tab: (document.querySelector
 const secTop = (c) => `Math.round(document.getElementById('sec-${c}')?.getBoundingClientRect().top) + ' bar=' + getComputedStyle(document.documentElement).getPropertyValue('--bar-h')`;
 
 const OFFLINE = !!process.env.OFFLINE;
+if (OFFLINE) {
+  await send("Network.enable");
+  await send("Network.setBlockedURLs", { urls: ["https://fonts.googleapis.com/*", "https://fonts.gstatic.com/*"] });
+}
 const fails = [];
 const check = (name, ok, detail = "") => { console.log(`${ok ? "ok  " : "FAIL"} ${name}${detail ? "  " + detail : ""}`); if (!ok) fails.push(name); };
 const V = async () => JSON.parse(await ev(view));

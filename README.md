@@ -19,12 +19,13 @@ A watch-order guide to every film and series in eleven franchises: Marvel, X-Men
   - `#xmen/fox-xmen`, or just `#fox-xmen`, also scrolls to that section.
 - **My ratings.** Import your IMDb ratings (their CSV export) and your Douban watched list (a bookmarklet) to see your scores next to the site's.
   - They stay in your browser and are never uploaded.
+- **Offline viewing.** After a visit, reopen the guide and posters you’ve viewed, including full posters you’ve enlarged. The guide checks for updates when you open it online.
 - **A few hidden extras.**
 
 ## Layout
 
 ```
-site/            the built site: index.html, posters/, icons, 404.html, _headers, robots.txt, sitemap.xml.
+site/            the built site: index.html, sw.js, posters/, icons, 404.html, _headers, robots.txt, sitemap.xml.
                  Deploy this folder as is.
 pipeline/        the scripts, template and data that build it
   brand/         sources for the icons and the social card
@@ -62,9 +63,11 @@ The steps behind `make data`, run from `pipeline/`. Everything under `pipeline/l
 | Match series seasons, and films without a Douban ID | `node local/douban/m.mjs` | `local/douban/m.json` |
 | Read every later-season page those found, to check its IMDb ID and votes | `node local/douban/check.mjs` | `local/douban/check.json` |
 | Add ratings, runtimes and seasons, and cross-check sources | `python3 local/enrich.py` | `data_enriched.json`, `report.txt`, `rt.json`, `wiki_infobox.json`, `local/imdb/subset.json` |
-| Build the site | `python3 build.py` | `../site/index.html`, `404.html`, `_headers`, `robots.txt`, `sitemap.xml` |
+| Build the site | `python3 build.py` | `../site/index.html`, `sw.js`, `404.html`, `_headers`, `robots.txt`, `sitemap.xml` |
 
-A Douban match counts only when the Douban page lists the title's IMDb ID; a later season counts when its page lists the series or one of its episodes. `report.txt` lists every place where the sources disagree.
+The pipeline checks the IMDb ID on each Douban page against the title or an episode of its season. Manual matches require a documented reason. See `report.txt` for discrepancies between sources.
+
+The December 2026 refresh retained the previous Douban ratings and vote counts for two seasons. The IMDb dataset lacks the ID listed for [The Clone Wars season 7](https://movie.douban.com/subject/30280509/), and [Smallville season 2](https://movie.douban.com/subject/4236810/) lists no IMDb ID.
 
 ### Caches and refreshing ratings
 
@@ -91,7 +94,7 @@ To refresh:
 
 - `eggs.mjs` covers the hidden extras.
 - `ratings.mjs` covers links, history, the Douban bookmarklet and both rating imports. With `OFFLINE=1` it only parses the bookmarklet; without it, it runs the bookmarklet on a public Douban profile.
-- `site.mjs` serves `site/` with its `_headers` and covers the release files and meta tags, the Content-Security-Policy, keyboard focus and screen-reader announcements, recovery from bad stored settings, and the English and Chinese strings.
+- `site.mjs` serves `site/` with its `_headers` and covers the release files and meta tags, the Content-Security-Policy, keyboard focus and screen-reader announcements, recovery from bad stored settings, and the English and Chinese strings. It also simulates a catalog update and shuts down the server to check offline links and posters.
 
 Screenshots of any view:
 
@@ -104,8 +107,10 @@ node pipeline/tests/shot.mjs out.png 1300 900 "file://$PWD/site/index.html#dune"
 - **Wikipedia and Wikidata:** titles, release dates, runtimes, episode counts and most posters.
 - **TMDB:** posters where Wikipedia has none.
 - **IMDb:** ratings, runtimes and episodes, from IMDb's non-commercial datasets, which IMDb licenses for personal, non-commercial use only. Information courtesy of IMDb (https://www.imdb.com). Used with permission.
-- **Douban:** ratings and Chinese titles. Every match is checked against the IMDb ID shown on the Douban page.
+- **Douban:** ratings and Chinese titles, cross-checked against IMDb where an ID is available.
 - **Rotten Tomatoes:** Tomatometer and audience scores, per season where they exist.
+
+The December 2026 update includes [The Ninth Jedi](https://www.starwars.com/series/star-wars-visions-presents-the-ninth-jedi) and [season three of The Rings of Power](https://www.aboutamazon.com/news/entertainment/prime-video-november-films-shows-sports-2026). The upcoming dates for [Godzilla x Kong: Supernova](https://www.legendary.com/film/godzilla-x-kong-supernova/), [Star Wars: Starfighter](https://www.starwars.com/films/star-wars-starfighter) and [Spider-Man: Beyond the Spider-Verse](https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse) follow the studios’ US schedules.
 
 This is an unofficial fan index, not affiliated with any studio or rights holder. Posters belong to their owners.
 
@@ -113,8 +118,9 @@ This is an unofficial fan index, not affiliated with any studio or rights holder
 
 `site/` is a static site with no build step at serve time, made for Cloudflare Pages (output directory `site`, no build command). Links use URL fragments, so the host needs no rewrite rules.
 
-- `_headers` carries the security headers and a Content-Security-Policy that allows the page's one inline script by its hash. `make build` rewrites both files, so deploy `index.html` and `_headers` together.
-- Poster URLs carry a version, so `_headers` lets browsers keep posters for a year.
+- `_headers` carries the security headers and a Content-Security-Policy that allows the page's one inline script by its hash. Deploy `index.html`, `sw.js` and `_headers` together after `make build`.
+- On HTTPS or localhost, the service worker revalidates the page on each navigation and keeps a local copy for offline use. It caches poster images on demand. Browser storage limits or clearing site data can remove offline copies.
+- Poster URLs carry a version, so `_headers` lets browsers keep posters for a year. A new poster version retires the old service worker cache.
 - On Cloudflare, set the zone's Caching → Browser Cache TTL to "Respect Existing Headers". Otherwise its four-hour default overrides the page's revalidation and visitors can see a stale page.
 
 ## License

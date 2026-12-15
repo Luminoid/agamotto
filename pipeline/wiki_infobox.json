@@ -623,14 +623,18 @@
   ]
  },
  "Avengers: Doomsday": {
-  "runtime": 165,
-  "runtime_raw": "{{approx}} 165 minutes{{efn|''[[The Hollywood Reporter]]'' noted that the 165-minute runtime was set to allow for the film's premium format ticket sales in July 2026, adding that the film's final cut was \"unlikely to be locked this far in advance\" and could only change within a small margin given showtimes were being scheduled against the 165-minute runtime.}}",
+  "runtime": 150,
+  "runtime_raw": "150 minutes{{efn|[[Infinity Vision]] versions of the film are reported to have approximately one additional minute of footage, for a runtime of 151 minutes. The film was registered with the [[British Board of Film Classification]] under the 151-minute runtime.}}",
   "seasons": null,
   "episodes": null,
   "released": [
    [
+    "2026-12-14",
+    "Intuit Dome"
+   ],
+   [
     "2026-12-18",
-    ""
+    "United States"
    ]
   ]
  },
@@ -705,8 +709,12 @@
   "episodes": null,
   "released": [
    [
+    "2026-10-13",
+    "Los Angeles"
+   ],
+   [
     "2026-10-23",
-    ""
+    "United States"
    ]
   ]
  },
@@ -2810,11 +2818,16 @@
   ]
  },
  "VisionQuest": {
-  "runtime": null,
-  "runtime_raw": null,
-  "seasons": null,
-  "episodes": null,
-  "released": []
+  "runtime": 48,
+  "runtime_raw": "48–72 minutes",
+  "seasons": 1,
+  "episodes": 8,
+  "released": [
+   [
+    "2026-10-13",
+    ""
+   ]
+  ]
  },
  "The Punisher: One Last Kill": {
   "runtime": 51,
@@ -3764,14 +3777,18 @@
   ]
  },
  "Dune: Part Three": {
-  "runtime": null,
-  "runtime_raw": null,
+  "runtime": 150,
+  "runtime_raw": "150 minutes",
   "seasons": null,
   "episodes": null,
   "released": [
    [
+    "2026-12-02",
+    "TCL Chinese Theatre"
+   ],
+   [
     "2026-12-18",
-    ""
+    "United States"
    ]
   ]
  },
@@ -4402,8 +4419,8 @@
  "The Lord of the Rings: The Rings of Power": {
   "runtime": 61,
   "runtime_raw": "61–76 minutes",
-  "seasons": 2,
-  "episodes": 16,
+  "seasons": 3,
+  "episodes": 24,
   "released": [
    [
     "2022-09-01",
@@ -4468,8 +4485,8 @@
   ]
  },
  "Harry Potter (TV series)": {
-  "runtime": null,
-  "runtime_raw": null,
+  "runtime": 60,
+  "runtime_raw": "60 minutes",
   "seasons": null,
   "episodes": null,
   "released": []
@@ -4591,8 +4608,8 @@
   ]
  },
  "The Predator (film)": {
-  "runtime": 108,
-  "runtime_raw": "108 minutes",
+  "runtime": 107,
+  "runtime_raw": "107 minutes",
   "seasons": null,
   "episodes": null,
   "released": [
@@ -4615,6 +4632,58 @@
    [
     "2024-12-03",
     ""
+   ]
+  ]
+ },
+ "Star Wars: Visions Presents": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": 1,
+  "episodes": 8,
+  "released": [
+   [
+    "2026-08-05",
+    ""
+   ]
+  ]
+ },
+ "Spider-Man: Beyond the Spider-Verse": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": null,
+  "episodes": null,
+  "released": [
+   [
+    "2027-06-18",
+    ""
+   ]
+  ]
+ },
+ "Star Wars: Starfighter": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": null,
+  "episodes": null,
+  "released": [
+   [
+    "2027-05-28",
+    ""
+   ]
+  ]
+ },
+ "Godzilla x Kong: Supernova": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": null,
+  "episodes": null,
+  "released": [
+   [
+    "2027-03-24",
+    "International"
+   ],
+   [
+    "2027-03-26",
+    "United States"
    ]
   ]
  }

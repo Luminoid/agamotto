@@ -3,8 +3,6 @@ across-spider-verse      date 2023-06-01 (Wikidata) vs 2023-06-02 (Wikipedia inf
 against-mechagodzilla    zh title curated '哥斯拉×机械哥斯拉' vs Douban '哥斯拉X机械哥斯拉'
 agatha                   zh title curated '阿加莎：无所不在' vs Douban '女巫阿加莎'
 alien-3                  IMDb title 'Alien³' vs 'Alien 3'
-alien-earth              episodes Wikipedia 8 vs IMDb 9
-alien-earth              seasons Wikipedia 1 vs IMDb 2
 alien-resurrection       zh title curated '异形4：浴火重生' vs Douban '异形4'
 all-monsters-attack      IMDb year 1969 vs date 1971-12-08
 all-monsters-attack      date 1971-12-08 (Wikidata) vs 1969-12-20 (Wikipedia infobox [['1969-12-20', '']])
@@ -26,8 +24,6 @@ btas                     IMDb season split [(1, 60), (2, 10)] disagrees with Wik
 btas                     seasons Wikipedia 2 vs IMDb 4
 btas                     zh title curated '蝙蝠侠：动画系列' vs Douban '蝙蝠侠：动画版'
 catwoman                 date 2004-07-19 (Wikidata) vs 2004-07-23 (Wikipedia infobox [['2004-07-19', 'Los Angeles'], ['2004-07-23', 'United States']])
-children-of-dune         IMDb title 'Children of Dune' vs 'Frank Herbert's Children of Dune'
-children-of-dune         RT name 'Children of Dune' vs 'Frank Herbert's Children of Dune'
 children-of-dune         zh title curated '沙丘魔堡之风云再起' vs Douban '沙丘之子'
 clayface                 zh title curated '泥脸' vs Douban '泥面人'
 clone-wars               Douban 30280509 (星球大战：克隆人战争 第七季) lists IMDb tt8722840, which IMDb's datasets don't have
@@ -46,8 +42,6 @@ destoroyah               zh title curated '哥斯拉vs戴斯特洛伊亚' vs Dou
 destroy-all-monsters     IMDb year 1968 vs date 1969-05-28
 destroy-all-monsters     date 1969-05-28 (Wikidata) vs 1968-08-01 (Wikipedia infobox [['1968-08-01', 'Japan']])
 destroy-all-monsters     zh title curated '怪兽总进击' vs Douban '战龙哥斯拉之怪兽总进击'
-dune-2000                IMDb title 'Dune' vs 'Frank Herbert's Dune'
-dune-2000                RT name 'Dune' vs 'Frank Herbert's Dune'
 dune-2000                zh title curated '沙丘魔堡：世纪之战' vs Douban '沙丘魔堡2000'
 dune-part-three          zh title curated '沙丘：第三部' vs Douban '沙丘3'
 dune-part-two            zh title curated '沙丘：第二部' vs Douban '沙丘2'
@@ -58,14 +52,13 @@ echo                     date 2024-01-10 (Wikidata) vs 2024-01-09 (Wikipedia inf
 empire                   IMDb title 'Star Wars: Episode V - The Empire Strikes Back' vs 'The Empire Strikes Back'
 empire                   RT name 'Star Wars: Episode V - The Empire Strikes Back' vs 'The Empire Strikes Back'
 empire                   zh title curated '星球大战5：帝国反击战' vs Douban '星球大战2：帝国反击战'
+endgame                  runtime Wikipedia 181 vs IMDb 186 ('181 minutes')
 escape-apes              date 1971-05-12 (Wikidata) vs 1971-05-26 (Wikipedia infobox [['1971-05-26', '']])
 fantastic-beasts         zh title curated '怪兽与它们的产地' vs Douban '神奇动物在哪里'
 fantastic-four-first-steps zh title curated '神奇四侠：初露锋芒' vs Douban '神奇4侠：初露锋芒'
 fellowship               zh title curated '指环王：护戒使者' vs Douban '指环王1：护戒使者'
 final-wars               date 2004-11-29 (Wikidata) vs 2004-12-04 (Wikipedia infobox [['2004-11-29', 'Los Angeles'], ['2004-12-04', 'Japan']])
 final-wars               zh title curated '哥斯拉 最后战役' vs Douban '哥斯拉 终极战役'
-fns-spider-man           episodes Wikipedia 10 vs IMDb 11
-fns-spider-man           seasons Wikipedia 1 vs IMDb 2
 force-awakens            IMDb title 'Star Wars: Episode VII - The Force Awakens' vs 'Star Wars: The Force Awakens'
 force-awakens            date 2015-12-17 (Wikidata) vs 2015-12-18 (Wikipedia infobox [['2015-12-14', 'Hollywood, Los Angeles'], ['2015-12-18', 'United States']])
 ghidorah                 RT name 'Ghidrah, the Three-Headed Monster' vs 'Ghidorah, the Three-Headed Monster'
@@ -117,8 +110,6 @@ legion                   zh title curated '军团' vs Douban '大群'
 lois-clark               episodes Wikipedia 88 vs IMDb 87
 mando-grogu              RT name 'Star Wars: The Mandalorian and Grogu' vs 'The Mandalorian and Grogu'
 mando-grogu              zh title curated '曼达洛人与格罗古' vs Douban '星球大战：曼达洛人与古古'
-marvel-zombies           episodes Wikipedia 4 vs IMDb 5
-marvel-zombies           seasons Wikipedia 1 vs IMDb 2
 marvel-zombies           zh title curated '漫威僵尸' vs Douban '漫威丧尸'
 mask-of-phantasm         zh title curated '蝙蝠侠：鬼影之战' vs Douban '蝙蝠侠大战幻影人'
 maul-shadow-lord         zh title curated '摩尔：暗影领主' vs Douban '星球大战：摩尔-暗影之王'
@@ -135,8 +126,8 @@ morbius                  zh title curated '莫比亚斯：暗夜博士' vs Douba
 mothra-vs-godzilla       date 1964-09-17 (Wikidata) vs 1964-04-29 (Wikipedia infobox [['1964-04-29', 'Japan']])
 mothra-vs-godzilla       zh title curated '摩斯拉对哥斯拉' vs Douban '摩斯拉决战哥斯拉'
 new-hope                 RT name 'Star Wars: Episode IV - A New Hope' vs 'Star Wars'
-new-hope                 RT year 1981 vs 1977-05-25
 new-hope                 zh title curated '星球大战4：新希望' vs Douban '星球大战'
+ninth-jedi               zh title curated '星球大战：幻境 第九个绝地武士' vs Douban '星球大战：幻境 — 第九个绝地武士'
 origins-wolverine        zh title curated 'X战警前传：金刚狼' vs Douban '金刚狼'
 phantom-menace           RT year 2024 vs 1999-05-19
 prey                     zh title curated '铁血战士：狩猎追击' vs Douban '铁血战士：狩猎'
@@ -152,8 +143,6 @@ return-king-1980         zh title curated '王者再臨' vs Douban '王者无敌
 return-of-godzilla       zh title curated '哥斯拉' vs Douban '哥斯拉之怪兽王复活'
 revenge-sith             zh title curated '星球大战前传3：西斯的复仇' vs Douban '星球大战前传3：西斯的反击'
 rings-of-power           date 2022-09-02 (Wikidata) vs 2022-09-01 (Wikipedia infobox [['2022-09-01', '']])
-rings-of-power           episodes Wikipedia 16 vs IMDb 24
-rings-of-power           seasons Wikipedia 2 vs IMDb 3
 rings-of-power           zh title curated '魔戒：力量之戒' vs Douban '指环王：力量之戒'
 rise-apes                zh title curated '猿人争霸战：猩凶革命' vs Douban '猩球崛起'
 rise-skywalker           IMDb title 'Star Wars: Episode IX - The Rise of Skywalker' vs 'Star Wars: The Rise of Skywalker'
@@ -192,6 +181,7 @@ tokyo-sos                date 2003-11-03 (Wikidata) vs 2003-12-13 (Wikipedia inf
 tokyo-sos                zh title curated '哥斯拉×摩斯拉×机械哥斯拉 东京SOS' vs Douban '哥斯拉X摩斯拉X机械哥斯拉：东京SOS'
 two-towers               zh title curated '指环王：双塔奇兵' vs Douban '指环王2：双塔奇兵'
 venom                    date 2018-10-04 (Wikidata) vs 2018-10-05 (Wikipedia infobox [['2018-10-01', 'Fox Theater, Westwood Village'], ['2018-10-05', 'United States']])
+visionquest              date 2026-10-14 (Wikidata) vs 2026-10-13 (Wikipedia infobox [['2026-10-13', '']])
 vs-king-ghidorah         zh title curated '哥斯拉vs王者基多拉' vs Douban '哥斯拉VS王者基多拉'
 vs-mechagodzilla         IMDb year 1974 vs date 1977-03
 vs-mechagodzilla         RT year 1974 vs 1974-03-21
@@ -200,8 +190,6 @@ vs-mothra                IMDb title 'Godzilla and Mothra: The Battle for Earth' 
 vs-mothra                RT name 'Godzilla and Mothra: The Battle for Earth' vs 'Godzilla vs. Mothra'
 vs-mothra                zh title curated '哥斯拉vs摩斯拉' vs Douban '哥斯拉VS摩斯拉'
 war-apes                 zh title curated '猩球崛起：终极决战' vs Douban '猩球崛起3：终极之战'
-watchmen-tv              Douban 1972698 (守望者) is IMDb tt0409459, Watchmen (2009); dropped
-watchmen-tv              Douban 6008279 (守望者) is IMDb tt9548268, Shou wang zhe (2010); dropped
 wolverine-x-men          IMDb year 2008 vs date 2009-01-23
 wonder-man               zh title curated '神奇人' vs Douban '奇迹人'
 x-men-tas                IMDb title 'X-Men' vs 'X-Men: The Animated Series'

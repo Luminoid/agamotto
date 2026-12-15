@@ -24,7 +24,7 @@ const check = (name, ok, info = "") => { console.log(`${ok ? "ok  " : "FAIL"} ${
 const page = fs.readFileSync(path.join(SITE, "index.html"), "utf8");
 const headersFile = fs.readFileSync(path.join(SITE, "_headers"), "utf8");
 const pngSize = (f) => { const b = fs.readFileSync(path.join(SITE, f)); return `${b.readUInt32BE(16)}x${b.readUInt32BE(20)}`; };
-const files = ["favicon.ico", "favicon.svg", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "og.png", "robots.txt", "sitemap.xml", "404.html", "_headers"];
+const files = ["favicon.ico", "favicon.svg", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "og.png", "robots.txt", "sitemap.xml", "404.html", "_headers", "sw.js"];
 const missing = files.filter((f) => !fs.existsSync(path.join(SITE, f)));
 check("release files exist", !missing.length && fs.existsSync(path.join(ROOT, "LICENSE")), missing.join(", "));
 check("icon and card sizes", pngSize("favicon-16.png") === "16x16" && pngSize("favicon-32.png") === "32x32" && pngSize("apple-touch-icon.png") === "180x180" && pngSize("og.png") === "1200x630");
@@ -37,6 +37,16 @@ check("robots.txt and sitemap point at the canonical URL", fs.readFileSync(path.
 const inline = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
 const hash = inline.length === 1 && crypto.createHash("sha256").update(inline[0]).digest("base64");
 check("CSP hash matches the inline script", !!hash && headersFile.includes(`'sha256-${hash}'`));
+check("the preview has no worker registration", !fs.readFileSync(path.join(HERE, "..", "artifact.html"), "utf8").includes("serviceWorker"));
+const catalog = JSON.parse(page.match(/<script type="application\/json" id="data">(.*?)<\/script>/s)[1]);
+const { titles } = catalog;
+check("title keys are unique", new Set(titles.map((t) => t.key)).size === titles.length);
+check("every title has a name in both languages and a timeline placement", titles.every((t) =>
+  t.en && t.zh && t.places.length && t.places.every((p) => Object.hasOwn(catalog.continuities, p.c))));
+const score = (v, max) => v == null || (Number.isFinite(v) && v >= 0 && v <= max);
+check("title and season scores use the correct scales", titles.every((t) =>
+  score(t.imdb_r?.r, 10) && score(t.db_r?.r, 10) && score(t.rt_r?.c, 100) && score(t.rt_r?.a, 100) &&
+  (t.season_list || []).every((s) => score(s.db?.r, 10) && score(s.rt, 100))));
 check("IMDb's required credit line is on the page", page.includes('Information courtesy of IMDb (<a href="https://www.imdb.com"') && page.includes("). Used with permission.</p>"));
 check("crawlers get the heading without scripts", /<h1 id="h1">Watch <span class="bar">Order<\/span><\/h1>/.test(page));
 
@@ -60,15 +70,21 @@ const dash = JSON.stringify(T).match(/[^"]*—[^"]*/g);
 check("no em dashes in page strings", !dash, dash ? dash.join(" | ") : "");
 
 // ---------------------------------------------------------------- the page, served with its headers
-const block = headersFile.split(/\n(?=\/)/).find((b) => b.startsWith("/*\n"));
-const sent = Object.fromEntries(block.split("\n").slice(1).filter((l) => /^\s+\S/.test(l)).map((l) => { const i = l.indexOf(":"); return [l.slice(0, i).trim(), l.slice(i + 1).trim()]; }));
-const TYPES = { ".html": "text/html; charset=utf-8", ".webp": "image/webp", ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".txt": "text/plain", ".xml": "application/xml" };
+const blocks = headersFile.split(/\n(?=\/)/);
+const headersFor = (pattern) => Object.fromEntries(blocks.find((b) => b.startsWith(pattern + "\n")).split("\n").slice(1)
+  .filter((l) => /^\s+[^!\s]/.test(l)).map((l) => { const i = l.indexOf(":"); return [l.slice(0, i).trim(), l.slice(i + 1).trim()]; }));
+const sent = headersFor("/*"), workerHeaders = { ...sent, ...headersFor("/sw.js") };
+check("only the worker can fetch same-origin resources", sent["Content-Security-Policy"].includes("connect-src 'none'") &&
+  headersFile.includes("/sw.js\n  ! Content-Security-Policy") && workerHeaders["Cache-Control"] === "no-cache");
+const TYPES = { ".js": "text/javascript", ".html": "text/html; charset=utf-8", ".webp": "image/webp", ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".txt": "text/plain", ".xml": "application/xml" };
+let updated = false;
 const server = http.createServer((req, res) => {
   const p = decodeURIComponent(new URL(req.url, "http://x").pathname);
   const file = path.join(SITE, p === "/" ? "index.html" : p);
   const ok = file.startsWith(SITE) && fs.existsSync(file) && fs.statSync(file).isFile();
-  res.writeHead(ok ? 200 : 404, { ...sent, "Content-Type": TYPES[ok ? path.extname(file) : ".html"] || "application/octet-stream" });
-  res.end(fs.readFileSync(ok ? file : path.join(SITE, "404.html")));
+  res.writeHead(ok ? 200 : 404, { ...(p === "/sw.js" ? workerHeaders : sent), "Content-Type": TYPES[ok ? path.extname(file) : ".html"] || "application/octet-stream" });
+  if (updated && file === path.join(SITE, "index.html")) res.end(page.replace("<body>", "<body data-updated>"));
+  else res.end(fs.readFileSync(ok ? file : path.join(SITE, "404.html")));
 }).listen(0, "127.0.0.1");
 await new Promise((r) => server.on("listening", r));
 const BASE = `http://127.0.0.1:${server.address().port}/`;
@@ -102,12 +118,18 @@ const key = async (k) => {
 };
 await send("Runtime.enable");
 await send("Page.enable");
+await send("Network.enable");
+await send("Network.setBlockedURLs", { urls: ["https://fonts.googleapis.com/*", "https://fonts.gstatic.com/*"] });
 await send("Emulation.setDeviceMetricsOverride", { width: 1300, height: 900, deviceScaleFactor: 1, mobile: false });
 // CDP-injected scripts aren't subject to the page's CSP, so this can watch for violations
 await send("Page.addScriptToEvaluateOnNewDocument", { source: `window.__csp = []; document.addEventListener("securitypolicyviolation", (e) => window.__csp.push(e.violatedDirective + " " + e.blockedURI + " " + (e.sample || "")));` });
 
 await go(BASE + "#all", 2500);
 check("page renders under its CSP", (await ev(`document.querySelectorAll(".section").length`)) > 40 && (await ev(`document.title`)).startsWith("Agamotto"));
+check("worker controls the first visit", await ev(`!!navigator.serviceWorker.controller`));
+check("first visit caches the catalog", await ev(`caches.match("/").then(Boolean)`));
+check("first visit caches the first visible thumbnail", await ev(`caches.match(document.querySelector(".thumb img").src).then(Boolean)`),
+  await ev(`document.querySelector(".thumb img").currentSrc`));
 // things that inject markup with style attributes, SVG and the dialog
 await ev(`document.getElementById("mine-open").click()`); await sleep(300);
 await ev(`document.getElementById("mine").close()`);
@@ -152,6 +174,7 @@ await go(BASE + "#xmen", 2000);
 check("cards show vote counts and Certified Fresh", (await ev(`document.querySelectorAll(".sc.imdb .vn").length`)) > 10 && (await ev(`document.querySelectorAll(".sc.rt .cf").length`)) > 3);
 await ev(`(() => { const b = document.querySelector(".thumb[data-zoom]"); b.focus(); b.click(); })()`); await sleep(900);
 check("a poster opens the whole poster", await ev(`document.getElementById("zoom").open && document.querySelector("#zoom img").naturalWidth > 150`));
+check("the full poster enters the offline cache", await ev(`caches.match(document.querySelector("#zoom img").src).then(Boolean)`));
 await key("Escape"); await sleep(300);
 check("closing the poster returns focus to it", !(await ev(`document.getElementById("zoom").open`)) && (await ev(`!!document.activeElement.dataset.zoom`)));
 
@@ -169,8 +192,20 @@ await ev(`document.getElementById("mine-open").click()`); await sleep(300);
 check("a pasted date that isn't a string can't lock the dialog", await ev(`document.getElementById("mine").open && !!document.getElementById("db-msg")`));
 await ev(`document.querySelector('[data-act="rm-db"]').focus(); document.querySelector('[data-act="rm-db"]').click()`); await sleep(300);
 check("removing ratings hands focus to the import button", (await ev(`document.activeElement.dataset.act`)) === "import-db");
+
+// Simulate an update, then take the entire origin offline. A new query forces a real navigation.
+updated = true;
+await go(BASE + "?online#xmen");
+check("online navigation picks up the new catalog", await ev(`document.body.hasAttribute("data-updated")`));
+server.close();
+server.closeAllConnections();
+await go(BASE + "index.html?offline#xmen/fox-xmen");
+check("offline deep link opens the updated catalog", await ev(`document.body.hasAttribute("data-updated") &&
+  document.querySelector('.chip[aria-pressed="true"]').dataset.id === "xmen" && location.hash === "#xmen/fox-xmen"`));
+check("viewed thumbnail works offline", await ev(`document.querySelector(".thumb img").naturalWidth > 0`));
+await ev(`document.querySelector(".thumb[data-zoom]").click()`); await sleep(400);
+check("viewed full poster works offline", await ev(`document.querySelector("#zoom img").naturalWidth > 150`));
 check("no page exceptions", !errors.length, errors.join(" | "));
 
-server.close();
 console.log(failed ? `\n${failed} failed` : "\nall site checks passed");
 process.exit(failed ? 1 : 0);

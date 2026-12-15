@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-10",
+ "generated": "2026-12-15",
  "continuities": {
   "mcu": {
    "f": "marvel",
@@ -2425,6 +2425,32 @@
     {
      "c": "spiderverse",
      "n": 20,
+     "se": "",
+     "sz": "",
+     "s": null
+    }
+   ]
+  },
+  {
+   "key": "beyond-spider-verse",
+   "kind": "movie",
+   "anim": true,
+   "en": "Spider-Man: Beyond the Spider-Verse",
+   "zh": "蜘蛛侠：超越宇宙",
+   "date": "2027-06-18",
+   "imdb": "tt16360004",
+   "douban": "35715647",
+   "rt": "m/spider_man_beyond_the_spider_verse",
+   "wiki": "Spider-Man: Beyond the Spider-Verse",
+   "qid": "Q110152284",
+   "poster": "posters/beyond-spider-verse.webp",
+   "poster_from": "Spider-Man: Beyond the Spider-Verse",
+   "pw": 250,
+   "ph": 370,
+   "places": [
+    {
+     "c": "spiderverse",
+     "n": 30,
      "se": "",
      "sz": "",
      "s": null
@@ -6053,6 +6079,32 @@
    ]
   },
   {
+   "key": "starfighter",
+   "kind": "movie",
+   "anim": false,
+   "en": "Star Wars: Starfighter",
+   "zh": "星球大战：星际战机",
+   "date": "2027-05-28",
+   "imdb": "tt28069611",
+   "douban": null,
+   "rt": "m/star_wars_starfighter",
+   "wiki": "Star Wars: Starfighter",
+   "qid": "Q133894182",
+   "poster": "posters/starfighter.webp",
+   "poster_from": "Star Wars: Starfighter",
+   "pw": 260,
+   "ph": 385,
+   "places": [
+    {
+     "c": "sw-canon",
+     "n": 40,
+     "se": "c. 40 ABY",
+     "sz": "约雅汶后40年",
+     "s": null
+    }
+   ]
+  },
+  {
    "key": "clone-wars-2003",
    "kind": "series",
    "anim": true,
@@ -6098,6 +6150,32 @@
     {
      "c": "sw-legends",
      "n": 20,
+     "se": "Non-canon",
+     "sz": "非正史",
+     "s": null
+    }
+   ]
+  },
+  {
+   "key": "ninth-jedi",
+   "kind": "series",
+   "anim": true,
+   "en": "Star Wars: Visions Presents – The Ninth Jedi",
+   "zh": "星球大战：幻境 第九个绝地武士",
+   "date": "2026-08-05",
+   "imdb": "tt43337681",
+   "douban": null,
+   "rt": null,
+   "wiki": "Star Wars: Visions Presents",
+   "qid": "Q140530109",
+   "poster": "posters/ninth-jedi.webp",
+   "poster_from": "Star Wars: Visions Presents",
+   "pw": 260,
+   "ph": 385,
+   "places": [
+    {
+     "c": "sw-legends",
+     "n": 30,
      "se": "Non-canon",
      "sz": "非正史",
      "s": null
@@ -6729,6 +6807,32 @@
    ]
   },
   {
+   "key": "gxk-supernova",
+   "kind": "movie",
+   "anim": false,
+   "en": "Godzilla x Kong: Supernova",
+   "zh": "哥斯拉大战金刚3：超新星之战",
+   "date": "2027-03-26",
+   "imdb": "tt32561550",
+   "douban": "36889289",
+   "rt": null,
+   "wiki": "Godzilla x Kong: Supernova",
+   "qid": "Q133820356",
+   "poster": "posters/gxk-supernova.webp",
+   "poster_from": "Godzilla x Kong: Supernova",
+   "pw": 271,
+   "ph": 368,
+   "places": [
+    {
+     "c": "monsterverse",
+     "n": 80,
+     "se": "",
+     "sz": "",
+     "s": null
+    }
+   ]
+  },
+  {
    "key": "minus-one",
    "kind": "movie",
    "anim": false,
@@ -6774,8 +6878,8 @@
     {
      "c": "gz-reiwa",
      "n": 20,
-     "se": "After 1947",
-     "sz": "1947年后",
+     "se": "1949",
+     "sz": "1949年",
      "s": null
     }
    ]
@@ -8100,8 +8204,8 @@
     {
      "c": "dune-legendary",
      "n": 40,
-     "se": "Nearly 20 years later",
-     "sz": "近二十年后",
+     "se": "17 years later",
+     "sz": "17年后",
      "s": null
     }
    ]
