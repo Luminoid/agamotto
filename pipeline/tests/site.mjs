@@ -24,15 +24,23 @@ const check = (name, ok, info = "") => { console.log(`${ok ? "ok  " : "FAIL"} ${
 const page = fs.readFileSync(path.join(SITE, "index.html"), "utf8");
 const headersFile = fs.readFileSync(path.join(SITE, "_headers"), "utf8");
 const pngSize = (f) => { const b = fs.readFileSync(path.join(SITE, f)); return `${b.readUInt32BE(16)}x${b.readUInt32BE(20)}`; };
-const files = ["favicon.ico", "favicon.svg", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "og.png", "robots.txt", "sitemap.xml", "404.html", "_headers", "sw.js"];
+const icons = ["favicon.svg", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png"];
+const artwork = [...icons, "og.png"];
+const files = ["favicon.ico", ...artwork.map((name) => `icons/${name}`), "robots.txt", "sitemap.xml", "404.html", "_headers", "_redirects", "sw.js"];
 const missing = files.filter((f) => !fs.existsSync(path.join(SITE, f)));
 check("release files exist", !missing.length && fs.existsSync(path.join(ROOT, "LICENSE")), missing.join(", "));
-check("icon and card sizes", pngSize("favicon-16.png") === "16x16" && pngSize("favicon-32.png") === "32x32" && pngSize("apple-touch-icon.png") === "180x180" && pngSize("og.png") === "1200x630");
+check("icon and card sizes", pngSize("icons/favicon-16.png") === "16x16" && pngSize("icons/favicon-32.png") === "32x32" &&
+  pngSize("icons/apple-touch-icon.png") === "180x180" && pngSize("icons/og.png") === "1200x630" && pngSize("../.github/social-preview.png") === "1280x640");
+const redirects = fs.readFileSync(path.join(SITE, "_redirects"), "utf8").split("\n");
+check("legacy asset URLs serve the moved files", artwork.every((name) => redirects.includes(`/${name} /icons/${name} 200`)));
 const tags = ['name="description"', 'rel="canonical"', 'property="og:title"', 'property="og:description"', 'property="og:type"', 'property="og:url"', 'property="og:image"',
   'name="twitter:card"', 'name="twitter:title"', 'name="twitter:description"', 'name="twitter:image"', 'rel="apple-touch-icon"', 'charset="utf-8"', 'name="viewport"'];
 const head = page.slice(0, page.indexOf("</head>"));
 check("meta tags present", tags.every((t) => head.includes(t)), tags.filter((t) => !head.includes(t)).join(", "));
 const site = (head.match(/rel="canonical" href="([^"]+)"/) || [])[1];
+check("head links the icons and social card", icons.every((name) => head.includes(`href="icons/${name}"`)) &&
+  ["og:image", "twitter:image"].every((tag) => head.includes(`"${tag}" content="${site}icons/og.png"`)));
+check("nested 404s use the root icon path", fs.readFileSync(path.join(SITE, "404.html"), "utf8").includes('href="/icons/favicon.svg"'));
 check("robots.txt and sitemap point at the canonical URL", fs.readFileSync(path.join(SITE, "robots.txt"), "utf8").includes(`${site}sitemap.xml`) && fs.readFileSync(path.join(SITE, "sitemap.xml"), "utf8").includes(`<loc>${site}</loc>`), site);
 const inline = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
 const hash = inline.length === 1 && crypto.createHash("sha256").update(inline[0]).digest("base64");

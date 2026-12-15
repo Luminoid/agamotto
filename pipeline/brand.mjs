@@ -1,5 +1,5 @@
-// node brand.mjs : renders brand/ into site/ through headless Chrome: favicon.svg (a copy), favicon-16/32.png,
-// favicon.ico (16, 32 and 48 px PNGs), apple-touch-icon.png (180, opaque) and og.png (1200x630), plus GitHub's social
+// node brand.mjs renders brand/ into site/icons/ through headless Chrome (SVG, 16/32 px favicons, 180 px touch icon
+// and 1200x630 Open Graph image). It also writes site/favicon.ico (16, 32 and 48 px PNGs) and GitHub's social
 // preview at ../.github/social-preview.png (1280x640, uploaded by hand in the repo's settings). The cards need network
 // for their Google Fonts. Run it after editing anything in brand/; the outputs are committed.
 import { spawn } from "node:child_process";
@@ -11,6 +11,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const HERE = fileURLToPath(new URL(".", import.meta.url));
 const BRAND = path.join(HERE, "brand");
 const SITE = path.join(HERE, "..", "site");
+const ICONS = path.join(SITE, "icons");
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const PROFILE = fs.mkdtempSync(path.join(os.tmpdir(), "agamotto-"));
 const PORT = 9357;
@@ -52,11 +53,12 @@ const svgPage = (file) => pathToFileURL(path.join(BRAND, file)).href;
 
 const png = {};
 for (const px of [16, 32, 48]) png[px] = await render(svgPage("icon.svg"), px, px);
-fs.copyFileSync(path.join(BRAND, "icon.svg"), path.join(SITE, "favicon.svg"));
-fs.writeFileSync(path.join(SITE, "favicon-16.png"), png[16]);
-fs.writeFileSync(path.join(SITE, "favicon-32.png"), png[32]);
-fs.writeFileSync(path.join(SITE, "apple-touch-icon.png"), await render(svgPage("touch.svg"), 180, 180));
-fs.writeFileSync(path.join(SITE, "og.png"), await render(pathToFileURL(path.join(BRAND, "og.html")).href, 1200, 630));
+fs.mkdirSync(ICONS, { recursive: true });
+fs.copyFileSync(path.join(BRAND, "icon.svg"), path.join(ICONS, "favicon.svg"));
+fs.writeFileSync(path.join(ICONS, "favicon-16.png"), png[16]);
+fs.writeFileSync(path.join(ICONS, "favicon-32.png"), png[32]);
+fs.writeFileSync(path.join(ICONS, "apple-touch-icon.png"), await render(svgPage("touch.svg"), 180, 180));
+fs.writeFileSync(path.join(ICONS, "og.png"), await render(pathToFileURL(path.join(BRAND, "og.html")).href, 1200, 630));
 fs.mkdirSync(path.join(HERE, "..", ".github"), { recursive: true });
 fs.writeFileSync(path.join(HERE, "..", ".github", "social-preview.png"), await render(pathToFileURL(path.join(BRAND, "og.html")).href, 1280, 640));
 
@@ -73,5 +75,5 @@ sizes.forEach((px, i) => {
   offset += png[px].length;
 });
 fs.writeFileSync(path.join(SITE, "favicon.ico"), Buffer.concat([head, ...sizes.map((px) => png[px])]));
-console.log("wrote favicon.svg, favicon-16/32.png, favicon.ico, apple-touch-icon.png and og.png to site/, and .github/social-preview.png");
+console.log("wrote site/icons/, site/favicon.ico and .github/social-preview.png");
 process.exit(0);

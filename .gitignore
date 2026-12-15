@@ -1,16 +1,29 @@
-# everything that stays on the maintainer's machine; the site builds from the committed JSON with `make build`
-#   fetch.py, enrich.py   drive third-party sites
-#   douban/              the Douban scripts, their job queue and match files, and the headless Chrome profile (cookies)
-#   cache/, imdb/        HTTP responses and IMDb datasets (~550 MB, rebuildable)
+# Node and Cloudflare
+node_modules/
+.wrangler/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment and local files
+.env
+.env.*
+!.env.example
+.local/
+.claude/
+
+# OS, editors and logs
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.log
+
+# Maintainer-only data collection scripts, HTTP caches, datasets and browser profiles
 pipeline/local/
 
-# test screenshots
+# Test screenshots and the generated HTML preview
 pipeline/tests/*.png
-
-__pycache__/
-.claude/
-*.log
-.DS_Store
-
-# build output for the claude.ai preview (make build writes it)
 pipeline/artifact.html

@@ -7,6 +7,10 @@ A watch-order guide to every film and series in eleven franchises: Marvel, X-Men
 
 **Live**: [timeline.luminoid.dev](https://timeline.luminoid.dev) (EN · 中文 from the language switch)
 
+<p align="center">
+  <a href="https://timeline.luminoid.dev"><img src=".github/social-preview.png" alt="Agamotto watch orders for eleven film and TV franchises" width="720"></a>
+</p>
+
 ## Features
 
 - **One section per continuity.** The MCU, Sony's Spider-Man Universe, Toho's Shōwa era and the rest each get their own section on a vertical timeline.
@@ -25,8 +29,10 @@ A watch-order guide to every film and series in eleven franchises: Marvel, X-Men
 ## Layout
 
 ```
-site/            the built site: index.html, sw.js, posters/, icons, 404.html, _headers, robots.txt, sitemap.xml.
-                 Deploy this folder as is.
+site/            deploy this folder as is (index.html, sw.js, posters/, 404.html, _headers, _redirects, robots.txt, sitemap.xml)
+  icons/         SVG and PNG favicons, apple-touch-icon.png and the 1200×630 Open Graph card (og.png)
+  favicon.ico    fallback for browsers that request this file at the site root
+.github/social-preview.png  the 1280×640 repository preview for GitHub
 pipeline/        the scripts, template and data that build it
   brand/         sources for the icons and the social card
   tests/         headless Chrome checks and a screenshot tool
@@ -63,7 +69,7 @@ The steps behind `make data`, run from `pipeline/`. Everything under `pipeline/l
 | Match series seasons, and films without a Douban ID | `node local/douban/m.mjs` | `local/douban/m.json` |
 | Read every later-season page those found, to check its IMDb ID and votes | `node local/douban/check.mjs` | `local/douban/check.json` |
 | Add ratings, runtimes and seasons, and cross-check sources | `python3 local/enrich.py` | `data_enriched.json`, `report.txt`, `rt.json`, `wiki_infobox.json`, `local/imdb/subset.json` |
-| Build the site | `python3 build.py` | `../site/index.html`, `sw.js`, `404.html`, `_headers`, `robots.txt`, `sitemap.xml` |
+| Build the site | `python3 build.py` | `../site/index.html`, `sw.js`, `404.html`, `_headers`, `_redirects`, `robots.txt`, `sitemap.xml` |
 
 The pipeline checks the IMDb ID on each Douban page against the title or an episode of its season. Manual matches require a documented reason. See `report.txt` for discrepancies between sources.
 
@@ -116,7 +122,7 @@ This is an unofficial fan index, not affiliated with any studio or rights holder
 
 ## Deploying
 
-`site/` is a static site with no build step at serve time, made for Cloudflare Pages (output directory `site`, no build command). Links use URL fragments, so the host needs no rewrite rules.
+`site/` is a static site with no build step at serve time, made for Cloudflare Pages (output directory `site`, no build command). Navigation uses URL fragments. The generated `_redirects` file keeps older icon and Open Graph URLs working after the move to `icons/`.
 
 - `_headers` carries the security headers and a Content-Security-Policy that allows the page's one inline script by its hash. Deploy `index.html`, `sw.js` and `_headers` together after `make build`.
 - On HTTPS or localhost, the service worker revalidates the page on each navigation and keeps a local copy for offline use. It caches poster images on demand. Browser storage limits or clearing site data can remove offline copies.

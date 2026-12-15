@@ -1,4 +1,4 @@
-"""template.html + data_enriched.json -> the site (site/index.html, sw.js, 404.html, _headers, robots.txt, sitemap.xml)
+"""template.html + data_enriched.json -> the site (site/index.html, sw.js, 404.html, _headers, _redirects, robots.txt, sitemap.xml)
 and artifact.html (the head-less fragment for the claude.ai preview)."""
 import base64, hashlib, html as htmllib, json, os, re, urllib.parse
 
@@ -84,16 +84,16 @@ meta = f"""<meta charset="utf-8">
 <meta name="description" content="{a(DESCRIPTION)}">
 <link rel="canonical" href="{SITE_URL}/">
 <link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="icons/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agamotto">
 <meta property="og:title" content="{a(TITLE)}">
 <meta property="og:description" content="{a(DESCRIPTION)}">
 <meta property="og:url" content="{SITE_URL}/">
-<meta property="og:image" content="{SITE_URL}/og.png">
+<meta property="og:image" content="{SITE_URL}/icons/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{a(OG_ALT)}">
@@ -102,7 +102,7 @@ meta = f"""<meta charset="utf-8">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{a(TITLE)}">
 <meta name="twitter:description" content="{a(DESCRIPTION)}">
-<meta name="twitter:image" content="{SITE_URL}/og.png">
+<meta name="twitter:image" content="{SITE_URL}/icons/og.png">
 <meta name="twitter:image:alt" content="{a(OG_ALT)}">
 <script type="application/ld+json">{ld}</script>"""
 
@@ -144,7 +144,7 @@ CSP = "; ".join([
     "form-action 'none'",
     "frame-ancestors 'none'",
 ])
-ICONS = ("og.png", "favicon.ico", "favicon.svg", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png")
+ICONS = ("favicon.svg", "favicon-16.png", "favicon-32.png", "apple-touch-icon.png", "og.png")
 headers = f"""# Written by pipeline/build.py on every build: the CSP carries the hash of the page's one inline script.
 /*
   Content-Security-Policy: {CSP}
@@ -164,8 +164,16 @@ headers = f"""# Written by pipeline/build.py on every build: the CSP carries the
 # poster URLs carry a version (?v=), so browsers may keep them for a year
 /posters/*
   Cache-Control: public, max-age=31536000, immutable
-""" + "".join(f"\n/{name}\n  Cache-Control: public, max-age=86400\n" for name in ICONS)
+
+/favicon.ico
+  Cache-Control: public, max-age=86400
+
+/icons/*
+  Cache-Control: public, max-age=86400
+"""
 open(os.path.join(SITE, "_headers"), "w").write(headers)
+# Keep old icon URLs and links from cached social cards working.
+open(os.path.join(SITE, "_redirects"), "w").write("".join(f"/{name} /icons/{name} 200\n" for name in ICONS))
 open(os.path.join(SITE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
 open(os.path.join(SITE, "sitemap.xml"), "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -180,7 +188,7 @@ open(os.path.join(SITE, "404.html"), "w").write("""<!doctype html>
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
 <title>Not found · Agamotto</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
 <style>
 :root { --bg: #f2f3f6; --fg: #141821; --muted: #5a6273; --accent: #3b3f8f; }
 @media (prefers-color-scheme: dark) { :root { --bg: #0c0e13; --fg: #e8ebf1; --muted: #98a1b3; --accent: #a9adff; } }
@@ -202,6 +210,7 @@ a { color: var(--fg); font-weight: 600; text-underline-offset: 3px; }
 </body>
 </html>
 """)
-missing = [n for n in ICONS if not os.path.exists(os.path.join(SITE, n))]
-print(f"wrote {out}: {len(page.encode()) / 1024:.0f} KB, {len(data['titles'])} titles, plus sw.js, 404.html, _headers, robots.txt, "
+assets = ["favicon.ico", *(f"icons/{name}" for name in ICONS)]
+missing = [n for n in assets if not os.path.exists(os.path.join(SITE, n))]
+print(f"wrote {out}: {len(page.encode()) / 1024:.0f} KB, {len(data['titles'])} titles, plus sw.js, 404.html, _headers, _redirects, robots.txt, "
       f"sitemap.xml and the artifact fragment" + (f"; missing icons (run make icons): {', '.join(missing)}" if missing else ""))
