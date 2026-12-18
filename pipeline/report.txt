@@ -68,9 +68,12 @@ ghost-rider-2            IMDb year 2011 vs date 2012-02-17
 gigan                    IMDb year 1972 vs date 1977-08
 gigan                    date 1977-08 (Wikidata) vs 1972-03-12 (Wikipedia infobox [['1972-03-12', '']])
 gigan                    zh title curated '地球攻击命令 哥斯拉对盖刚' vs Douban '战龙哥斯拉之决战宇宙魔龙'
+gmk                      IMDb year 2001 vs date 2003-08-31
 gmk                      RT name 'Godzilla, Mothra, King Ghidorah: Giant Monsters All-Out Attack!' vs 'Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack'
-gmk                      date 2001-11-03 (Wikidata) vs 2001-12-15 (Wikipedia infobox [['2001-11-03', 'Tokyo International Film Festival'], ['2001-12-15', 'Japan']])
+gmk                      date 2003-08-31 (Wikidata) vs 2001-12-15 (Wikipedia infobox [['2001-11-03', 'Tokyo International Film Festival'], ['2001-12-15', 'Japan']])
 godzilla-1998            zh title curated '酷斯拉' vs Douban '哥斯拉'
+godzilla-2000            IMDb year 1999 vs date 2000-08-18
+godzilla-2000            date 2000-08-18 (Wikidata) vs 1999-12-11 (Wikipedia infobox [['1999-11-06', 'Tokyo International Film Festival'], ['1999-12-11', 'Japan']])
 godzilla-2000            runtime Wikipedia 107 vs IMDb 99 ('107 minutes{{sfn|Kalat|2010|p=230}}')
 godzilla-the-series      zh title curated '哥斯拉末世龙战' vs Douban '哥斯拉 末世龙战'
 gotg-holiday             zh title curated '银河护卫队假日特别篇' vs Douban '银河护卫队：假日特辑'
@@ -114,7 +117,7 @@ marvel-zombies           zh title curated '漫威僵尸' vs Douban '漫威丧尸
 mask-of-phantasm         zh title curated '蝙蝠侠：鬼影之战' vs Douban '蝙蝠侠大战幻影人'
 maul-shadow-lord         zh title curated '摩尔：暗影领主' vs Douban '星球大战：摩尔-暗影之王'
 mechagodzilla-ii         zh title curated '哥斯拉vs机械哥斯拉' vs Douban '哥斯拉VS机械哥斯拉'
-megaguirus               RT year 2003 vs 2000
+megaguirus               RT year 2003 vs 2000-12-16
 megaguirus               zh title curated '哥斯拉×美加基拉斯 G消灭作战' vs Douban '哥斯拉大战超翔龙'
 megalon                  IMDb year 1973 vs date 1976-04
 megalon                  RT year 1973 vs 1973-03-17
@@ -181,7 +184,6 @@ tokyo-sos                date 2003-11-03 (Wikidata) vs 2003-12-13 (Wikipedia inf
 tokyo-sos                zh title curated '哥斯拉×摩斯拉×机械哥斯拉 东京SOS' vs Douban '哥斯拉X摩斯拉X机械哥斯拉：东京SOS'
 two-towers               zh title curated '指环王：双塔奇兵' vs Douban '指环王2：双塔奇兵'
 venom                    date 2018-10-04 (Wikidata) vs 2018-10-05 (Wikipedia infobox [['2018-10-01', 'Fox Theater, Westwood Village'], ['2018-10-05', 'United States']])
-visionquest              date 2026-10-14 (Wikidata) vs 2026-10-13 (Wikipedia infobox [['2026-10-13', '']])
 vs-king-ghidorah         zh title curated '哥斯拉vs王者基多拉' vs Douban '哥斯拉VS王者基多拉'
 vs-mechagodzilla         IMDb year 1974 vs date 1977-03
 vs-mechagodzilla         RT year 1974 vs 1974-03-21

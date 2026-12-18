@@ -624,7 +624,7 @@
  },
  "Avengers: Doomsday": {
   "runtime": 150,
-  "runtime_raw": "150 minutes{{efn|[[Infinity Vision]] versions of the film are reported to have approximately one additional minute of footage, for a runtime of 151 minutes. The film was registered with the [[British Board of Film Classification]] under the 151-minute runtime.}}",
+  "runtime_raw": "150 minutes{{efn|name=post-credits|[[Infinity Vision]] versions of the film have approximately one additional minute of exclusive footage onto its post-credits scene, totalling its runtime to 151 minutes.}}",
   "seasons": null,
   "episodes": null,
   "released": [
@@ -4417,8 +4417,8 @@
   ]
  },
  "The Lord of the Rings: The Rings of Power": {
-  "runtime": 61,
-  "runtime_raw": "61–76 minutes",
+  "runtime": 54,
+  "runtime_raw": "54–76 minutes",
   "seasons": 3,
   "episodes": 24,
   "released": [
@@ -4684,6 +4684,42 @@
    [
     "2027-03-26",
     "United States"
+   ]
+  ]
+ },
+ "Avengers: Secret Wars": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": null,
+  "episodes": null,
+  "released": [
+   [
+    "2027-12-17",
+    ""
+   ]
+  ]
+ },
+ "The Lord of the Rings: The Hunt for Gollum": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": null,
+  "episodes": null,
+  "released": [
+   [
+    "2027-12-17",
+    ""
+   ]
+  ]
+ },
+ "Man of Tomorrow (film)": {
+  "runtime": null,
+  "runtime_raw": null,
+  "seasons": null,
+  "episodes": null,
+  "released": [
+   [
+    "2027-07-09",
+    ""
    ]
   ]
  }

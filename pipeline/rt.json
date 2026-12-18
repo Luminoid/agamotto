@@ -96,7 +96,7 @@
  "avengers": {
   "main": {
    "c": 91,
-   "cn": 365,
+   "cn": 366,
    "cert": true,
    "a": 91,
    "name": "Marvel's the Avengers",
@@ -655,7 +655,7 @@
  "quantumania": {
   "main": {
    "c": 46,
-   "cn": 414,
+   "cn": 415,
    "cert": false,
    "a": 81,
    "name": "Ant-Man and The Wasp: Quantumania",
@@ -667,7 +667,7 @@
  "gotg-3": {
   "main": {
    "c": 82,
-   "cn": 409,
+   "cn": 410,
    "cert": true,
    "a": 94,
    "name": "Guardians of the Galaxy Vol. 3",
@@ -713,7 +713,7 @@
  "deadpool-wolverine": {
   "main": {
    "c": 77,
-   "cn": 421,
+   "cn": 422,
    "cert": true,
    "a": 94,
    "name": "Deadpool & Wolverine",
@@ -799,8 +799,8 @@
  },
  "brave-new-world": {
   "main": {
-   "c": 46,
-   "cn": 368,
+   "c": 47,
+   "cn": 369,
    "cert": false,
    "a": 75,
    "name": "Captain America: Brave New World",
@@ -812,7 +812,7 @@
  "thunderbolts": {
   "main": {
    "c": 88,
-   "cn": 385,
+   "cn": 386,
    "cert": true,
    "a": 93,
    "name": "Thunderbolts*",
@@ -858,7 +858,7 @@
  "fantastic-four-first-steps": {
   "main": {
    "c": 86,
-   "cn": 408,
+   "cn": 409,
    "cert": true,
    "a": 90,
    "name": "The Fantastic Four: First Steps",
@@ -870,7 +870,7 @@
  "brand-new-day": {
   "main": {
    "c": 90,
-   "cn": 441,
+   "cn": 444,
    "cert": true,
    "a": 97,
    "name": "Spider-Man: Brand New Day",
@@ -903,10 +903,10 @@
  },
  "avengers-doomsday": {
   "main": {
-   "c": null,
-   "cn": 0,
+   "c": 42,
+   "cn": 260,
    "cert": false,
-   "a": null,
+   "a": 84,
    "name": "Avengers: Doomsday",
    "year": "2026",
    "seasons": null
@@ -1727,7 +1727,7 @@
  "new-mutants": {
   "main": {
    "c": 36,
-   "cn": 136,
+   "cn": 137,
    "cert": false,
    "a": 55,
    "name": "The New Mutants",
@@ -2153,7 +2153,7 @@
  "clayface": {
   "main": {
    "c": 77,
-   "cn": 235,
+   "cn": 237,
    "cert": true,
    "a": 94,
    "name": "Clayface",
@@ -2463,7 +2463,7 @@
  "batman-returns": {
   "main": {
    "c": 82,
-   "cn": 93,
+   "cn": 94,
    "cert": true,
    "a": 73,
    "name": "Batman Returns",
@@ -2771,7 +2771,7 @@
     "c": 92,
     "cn": 327,
     "cert": false,
-    "a": 56,
+    "a": 57,
     "name": "Season 2",
     "year": "2016",
     "seasons": null
@@ -3165,7 +3165,7 @@
    "c": 100,
    "cn": 16,
    "cert": false,
-   "a": 94,
+   "a": 93,
    "name": "Batman Beyond",
    "year": "1999",
    "seasons": 3
@@ -3175,7 +3175,7 @@
     "c": 100,
     "cn": 9,
     "cert": false,
-    "a": 95,
+    "a": 94,
     "name": "Season 1",
     "year": "1999",
     "seasons": null
@@ -3184,7 +3184,7 @@
     "c": null,
     "cn": 0,
     "cert": false,
-    "a": 94,
+    "a": 93,
     "name": "Season 2",
     "year": "1999",
     "seasons": null
@@ -3193,7 +3193,7 @@
     "c": 100,
     "cn": 7,
     "cert": false,
-    "a": 94,
+    "a": 93,
     "name": "Season 3",
     "year": "2000",
     "seasons": null
@@ -4312,7 +4312,7 @@
  "rogue-one": {
   "main": {
    "c": 84,
-   "cn": 460,
+   "cn": 461,
    "cert": true,
    "a": 87,
    "name": "Rogue One: A Star Wars Story",
@@ -4444,7 +4444,7 @@
  "mando-grogu": {
   "main": {
    "c": 60,
-   "cn": 336,
+   "cn": 337,
    "cert": false,
    "a": 86,
    "name": "Star Wars: The Mandalorian and Grogu",
@@ -4656,21 +4656,21 @@
   },
   "seasons": {
    "1": {
-    "c": 89,
-    "cn": 9,
+    "c": 100,
+    "cn": null,
     "cert": false,
-    "a": 92,
+    "a": null,
     "name": "Season 1",
-    "year": "2001",
+    "year": "2004",
     "seasons": null
    },
    "2": {
     "c": 100,
-    "cn": 10,
+    "cn": null,
     "cert": false,
-    "a": 95,
+    "a": null,
     "name": "Season 2",
-    "year": "2003",
+    "year": "2005",
     "seasons": null
    },
    "3": {
@@ -4773,7 +4773,7 @@
  "alien-1979": {
   "main": {
    "c": 93,
-   "cn": 210,
+   "cn": 211,
    "cert": true,
    "a": 94,
    "name": "Alien",
@@ -5044,7 +5044,7 @@
  "minus-zero": {
   "main": {
    "c": 91,
-   "cn": 230,
+   "cn": 232,
    "cert": true,
    "a": 95,
    "name": "Godzilla Minus Zero",
@@ -5116,7 +5116,7 @@
    "c": 56,
    "cn": 61,
    "cert": false,
-   "a": 54,
+   "a": 55,
    "name": "Godzilla 2000 (2000)",
    "year": "2000",
    "seasons": null
@@ -5656,10 +5656,10 @@
  },
  "dune-part-three": {
   "main": {
-   "c": 79,
-   "cn": 169,
+   "c": 78,
+   "cn": 278,
    "cert": true,
-   "a": null,
+   "a": 91,
    "name": "Dune: Part Three",
    "year": "2026",
    "seasons": null
@@ -5668,8 +5668,8 @@
  },
  "dune-1984": {
   "main": {
-   "c": 36,
-   "cn": 117,
+   "c": 37,
+   "cn": 147,
    "cert": false,
    "a": 65,
    "name": "Dune (1984)",
@@ -5680,8 +5680,8 @@
  },
  "children-of-dune": {
   "main": {
-   "c": 80,
-   "cn": 15,
+   "c": 78,
+   "cn": 32,
    "cert": false,
    "a": 68,
    "name": "Frank Herbert's Children of Dune",
@@ -5690,8 +5690,8 @@
   },
   "seasons": {
    "1": {
-    "c": 80,
-    "cn": 15,
+    "c": 78,
+    "cn": 32,
     "cert": false,
     "a": 68,
     "name": "Season 1",
@@ -5787,7 +5787,7 @@
  "rings-of-power": {
   "main": {
    "c": 85,
-   "cn": 604,
+   "cn": 605,
    "cert": false,
    "a": 53,
    "name": "The Lord of the Rings: The Rings of Power",
@@ -5814,8 +5814,8 @@
     "seasons": null
    },
    "3": {
-    "c": 87,
-    "cn": 88,
+    "c": 88,
+    "cn": 89,
     "cert": true,
     "a": 64,
     "name": "Season 3",
@@ -6243,8 +6243,8 @@
  },
  "dune-2000": {
   "main": {
-   "c": null,
-   "cn": 0,
+   "c": 70,
+   "cn": 43,
    "cert": false,
    "a": 72,
    "name": "Frank Herbert's Dune",
@@ -6253,8 +6253,8 @@
   },
   "seasons": {
    "1": {
-    "c": null,
-    "cn": 4,
+    "c": 70,
+    "cn": 43,
     "cert": false,
     "a": 72,
     "name": "Season 1",
@@ -6316,6 +6316,42 @@
    "cert": false,
    "a": null,
    "name": "Godzilla x Kong: Supernova",
+   "year": "2027",
+   "seasons": null
+  },
+  "seasons": {}
+ },
+ "avengers-secret-wars": {
+  "main": {
+   "c": null,
+   "cn": 0,
+   "cert": false,
+   "a": null,
+   "name": "Avengers: Secret Wars",
+   "year": "2027",
+   "seasons": null
+  },
+  "seasons": {}
+ },
+ "man-of-tomorrow": {
+  "main": {
+   "c": null,
+   "cn": 0,
+   "cert": false,
+   "a": null,
+   "name": "Man of Tomorrow",
+   "year": "2027",
+   "seasons": null
+  },
+  "seasons": {}
+ },
+ "hunt-for-gollum": {
+  "main": {
+   "c": null,
+   "cn": 0,
+   "cert": false,
+   "a": null,
+   "name": "The Lord of the Rings: The Hunt for Gollum",
    "year": "2027",
    "seasons": null
   },

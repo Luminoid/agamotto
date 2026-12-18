@@ -73,7 +73,7 @@ The steps behind `make data`, run from `pipeline/`. Everything under `pipeline/l
 
 The pipeline checks the IMDb ID on each Douban page against the title or an episode of its season. Manual matches require a documented reason. See `report.txt` for discrepancies between sources.
 
-The December 2026 refresh retained the previous Douban ratings and vote counts for two seasons. The IMDb dataset lacks the ID listed for [The Clone Wars season 7](https://movie.douban.com/subject/30280509/), and [Smallville season 2](https://movie.douban.com/subject/4236810/) lists no IMDb ID.
+The December 2026 refresh retained the previous Douban ratings and vote counts for two seasons. The IMDb dataset lacks the ID listed for [The Clone Wars season 7](https://movie.douban.com/subject/30280509/), and [Smallville season 2](https://movie.douban.com/subject/4236810/) lists no IMDb ID. [Godzilla Singular Point](https://movie.douban.com/subject/35214768/) remains a manual match because the IMDb ID on Douban differs by one digit.
 
 ### Caches and refreshing ratings
 
@@ -110,13 +110,17 @@ node pipeline/tests/shot.mjs out.png 1300 900 "file://$PWD/site/index.html#dune"
 
 ## Data sources
 
-- **Wikipedia and Wikidata:** titles, release dates, runtimes, episode counts and most posters.
+- **Wikipedia and Wikidata:** titles, release dates, runtimes, episode counts and most posters. A full date from a Wikipedia infobox fills in a missing month or day. Toho films use their Japanese theatrical dates.
 - **TMDB:** posters where Wikipedia has none.
 - **IMDb:** ratings, runtimes and episodes, from IMDb's non-commercial datasets, which IMDb licenses for personal, non-commercial use only. Information courtesy of IMDb (https://www.imdb.com). Used with permission.
 - **Douban:** ratings and Chinese titles, cross-checked against IMDb where an ID is available.
 - **Rotten Tomatoes:** Tomatometer and audience scores, per season where they exist.
 
+[Star Wars: Visions Volume 2](https://www.starwars.com/news/star-wars-visions-volume-2) uses the Disney+ premiere year for all nine shorts. The first two seasons of Justice League Unlimited use the July 2004 and February 2005 entries on the [shared Rotten Tomatoes season list](https://www.rottentomatoes.com/tv/justice_league#seasons). Their individual links lead to the earlier series.
+
 The December 2026 update includes [The Ninth Jedi](https://www.starwars.com/series/star-wars-visions-presents-the-ninth-jedi) and [season three of The Rings of Power](https://www.aboutamazon.com/news/entertainment/prime-video-november-films-shows-sports-2026). The upcoming dates for [Godzilla x Kong: Supernova](https://www.legendary.com/film/godzilla-x-kong-supernova/), [Star Wars: Starfighter](https://www.starwars.com/films/star-wars-starfighter) and [Spider-Man: Beyond the Spider-Verse](https://www.sonypicturesanimation.com/projects/films/spider-man-beyond-spider-verse) follow the studios’ US schedules.
+
+The guide also lists [Man of Tomorrow](https://www.dc.com/blog/2025-09-03/superman-sequel-coming-to-theaters-in-2027) for July 9, 2027, and [Avengers: Secret Wars](https://www.rottentomatoes.com/m/avengers_secret_wars) and [The Lord of the Rings: The Hunt for Gollum](https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_hunt_for_gollum) for December 17, 2027. These cards use Jim Lee’s announcement art from DC and the two posters from Rotten Tomatoes, respectively.
 
 This is an unofficial fan index, not affiliated with any studio or rights holder. Posters belong to their owners.
 

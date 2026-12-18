@@ -150,6 +150,7 @@ T("fantastic-four-first-steps", "The Fantastic Four: First Steps", "movie", "mcu
 T("brand-new-day", "Spider-Man: Brand New Day", "movie", "mcu", 550)
 T("visionquest", "VisionQuest", "series", "mcu", 560)
 T("avengers-doomsday", "Avengers: Doomsday", "movie", "mcu", 570)
+T("avengers-secret-wars", "Avengers: Secret Wars", "movie", "mcu", 580)
 
 # ---------------------------------------------------------------- Marvel Television
 T("agent-carter", "Agent Carter (TV series)", "series", "marvel-tv", 1946, "1946")
@@ -231,6 +232,7 @@ T("peacemaker", "Peacemaker (TV series)", "series", "dcu", 30, season=2, also=[(
 T("supergirl-2026", "Supergirl (2026 film)", "movie", "dcu", 40)
 T("lanterns", "Lanterns (TV series)", "series", "dcu", 50)
 T("clayface", "Clayface (film)", "movie", "dcu", 60)
+T("man-of-tomorrow", "Man of Tomorrow (film)", "movie", "dcu", 70)
 
 # ---------------------------------------------------------------- DC Extended Universe
 T("wonder-woman", "Wonder Woman (2017 film)", "movie", "dceu", 10, "1918")
@@ -496,6 +498,7 @@ SEQ("me-jackson", [
     ("hobbit-1", "The Hobbit: An Unexpected Journey", "movie", *TA(2941)),
     ("hobbit-2", "The Hobbit: The Desolation of Smaug", "movie", *TA(2941)),
     ("hobbit-3", "The Hobbit: The Battle of the Five Armies", "movie", *TA(2941)),
+    ("hunt-for-gollum", "The Lord of the Rings: The Hunt for Gollum", "movie"),
     ("fellowship", "The Lord of the Rings: The Fellowship of the Ring", "movie", *TA("3001–3019")),
     ("two-towers", "The Lord of the Rings: The Two Towers", "movie", *TA(3019)),
     ("return-king", "The Lord of the Rings: The Return of the King", "movie", *TA("3019–3021")),
@@ -537,7 +540,7 @@ SEQ("westeros", [
 
 # ---------------------------------------------------------------- official MCU order
 # Marvel's "Complete MCU Timeline" on Disney+ (marvel.com, 2026-06-02), seasons placed separately.
-# Brand New Day, VisionQuest and Doomsday postdate that list and follow One Last Kill.
+# Later releases follow One Last Kill until Marvel places them on the timeline.
 MCU_ORDER = [
     ("eyes-of-wakanda", None, "1260 BC–1896", "公元前1260年–1896年"),
     ("captain-america-tfa", None, "1943–1945"), ("captain-marvel", None, "1995"), ("iron-man", None, "2010"),
@@ -563,6 +566,7 @@ MCU_ORDER = [
     ("born-again", 1), ("brave-new-world", None), ("thunderbolts", None),
     ("fantastic-four-first-steps", None, "Earth-828", "地球-828"), ("wonder-man", None), ("born-again", 2),
     ("punisher-one-last-kill", None), ("brand-new-day", None), ("visionquest", None), ("avengers-doomsday", None),
+    ("avengers-secret-wars", None),
 ]
 
 

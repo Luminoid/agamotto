@@ -58,6 +58,10 @@ const atTop = async (c) => { const top = await ev(`Math.round(document.getElemen
 // A: links and history
 await go(SITE, 1800);
 let v = await V(); check("plain load opens All and writes #all", v.hash === "#all" && v.tab === "all" && v.sections > 40, JSON.stringify(v));
+const unlimited = await ev(`[...document.querySelector('[data-zoom="jlu"]').closest('article').querySelectorAll('.st a[href*="rottentomatoes.com"]')].map(a => a.href)`);
+check("Justice League Unlimited links to the dated list for its two ambiguous seasons only",
+  unlimited[0] === "https://www.rottentomatoes.com/tv/justice_league#seasons" && unlimited[1] === unlimited[0] &&
+  unlimited[2] === "https://www.rottentomatoes.com/tv/justice_league_unlimited/s03");
 await go("about:blank", 300); await go(SITE + "#xmen/fox-xmen", 2500);
 v = await V(); check("#xmen/fox-xmen opens X-Men at that section", v.tab === "xmen" && await atTop("fox-xmen"), JSON.stringify(v));
 await go("about:blank", 300); await go(SITE + "#sw-legends", 2500);

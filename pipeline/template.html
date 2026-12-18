@@ -788,6 +788,12 @@ html[lang="zh-Hans"] .egg-stinger { font-family: var(--display-zh); }
   // a rating with its vote count; the count is shown small and read out in words
   const votes = (n, words) => (n ? `<span class="vn" aria-hidden="true">${esc(L().k(n))}</span><span class="vh">, ${esc(words(L().k(n)))}</span>` : "");
   const CF = '<svg class="cf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8l2.3 2 3-.6 1 2.9 2.9 1-.6 3 2 2.3-2 2.3.6 3-2.9 1-1 2.9-3-.6-2.3 2-2.3-2-3 .6-1-2.9-2.9-1 .6-3-2-2.3 2-2.3-.6-3 2.9-1 1-2.9 3 .6z"/><path class="tick" d="m7.4 12.4 3 3 6.2-6.4"/></svg>';
+  function rtUrl(t, season) {
+    // RT reuses the 2001 show's season links for Unlimited. The shared list distinguishes them by air date.
+    if (t.key === "jlu" && (season === 1 || season === 2)) return "https://www.rottentomatoes.com/tv/justice_league#seasons";
+    return `https://www.rottentomatoes.com/${t.rt}${season ? `/s${String(season).padStart(2, "0")}` : ""}`;
+  }
+
   function scoreChips(t, season) {
     const L_ = L();
     const en = encodeURIComponent(t.en);
@@ -814,7 +820,7 @@ html[lang="zh-Hans"] .egg-stinger { font-family: var(--display-zh); }
     const rr = t.rt_r;
     const crit = rtS != null ? rtS : rr ? rr.c : null;
     const aud = rtS == null && rr ? rr.a : null; // older cartoons have only an audience score
-    const rtHref = t.rt ? `https://www.rottentomatoes.com/${t.rt}${rtS != null ? `/s${String(season).padStart(2, "0")}` : ""}` : `https://www.rottentomatoes.com/search?search=${en}`;
+    const rtHref = t.rt ? rtUrl(t, rtS != null ? season : null) : `https://www.rottentomatoes.com/search?search=${en}`;
     const rtTip = crit != null ? L_.rtTip(crit, aud, rtS == null && rr && rr.cert, rtS != null ? season : null) : aud != null ? L_.rtAud(aud) : L_.rtName;
     const shown = crit ?? aud;
     const cert = rtS == null && rr && rr.cert ? `${CF}<span class="vh">, ${esc(L_.cert)}</span>` : "";
@@ -832,7 +838,7 @@ html[lang="zh-Hans"] .egg-stinger { font-family: var(--display-zh); }
     if (t.kind !== "series" || list.length < 2) return "";
     const rows = list.map((s) => {
       const db = s.db ? (s.db.r ? `<a href="https://movie.douban.com/subject/${s.db.id}/" ${ext}>${s.db.r.toFixed(1)}</a>` : `<a href="https://movie.douban.com/subject/${s.db.id}/" ${ext}>–</a>`) : "–";
-      const rt = s.rt != null && t.rt ? `<a href="https://www.rottentomatoes.com/${t.rt}/s${String(s.s).padStart(2, "0")}" ${ext}>${s.rt}%</a>` : "–";
+      const rt = s.rt != null && t.rt ? `<a href="${rtUrl(t, s.s)}" ${ext}>${s.rt}%</a>` : "–";
       const md = mine.douban ? myDouban(t, s.s) : null;
       const me = mine.douban ? `<td>${md ? (md.v ? starsHtml(md.v) + `<span class="vh">${esc(L_.myDb(md.v))}</span>` : `<span aria-hidden="true">✓</span><span class="vh">${esc(L_.mySeen)}</span>`) : "–"}</td>` : "";
       return `<tr><td>${esc(L_.sShort(s.s))}</td><td>${s.year || "–"}</td><td>${s.eps || "–"}</td><td>${db}</td>${me}<td>${rt}</td></tr>`;

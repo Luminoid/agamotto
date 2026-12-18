@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-18",
  "continuities": {
   "mcu": {
    "f": "marvel",
@@ -1816,9 +1816,9 @@
    "anim": false,
    "en": "VisionQuest",
    "zh": "幻视任务",
-   "date": "2026-10-14",
+   "date": "2026-10-13",
    "imdb": "tt23112594",
-   "douban": null,
+   "douban": "36137784",
    "rt": "tv/visionquest",
    "wiki": "VisionQuest",
    "qid": "Q126092795",
@@ -1856,6 +1856,32 @@
     {
      "c": "mcu",
      "n": 760,
+     "se": "",
+     "sz": "",
+     "s": null
+    }
+   ]
+  },
+  {
+   "key": "avengers-secret-wars",
+   "kind": "movie",
+   "anim": false,
+   "en": "Avengers: Secret Wars",
+   "zh": "复仇者联盟6",
+   "date": "2027-12-17",
+   "imdb": "tt21361444",
+   "douban": null,
+   "rt": "m/avengers_secret_wars",
+   "wiki": "Avengers: Secret Wars",
+   "qid": "Q113244842",
+   "poster": "posters/avengers-secret-wars.webp",
+   "poster_from": "Rotten Tomatoes",
+   "pw": 382,
+   "ph": 566,
+   "places": [
+    {
+     "c": "mcu",
+     "n": 770,
      "se": "",
      "sz": "",
      "s": null
@@ -3173,8 +3199,8 @@
    "qid": "Q221168",
    "poster": "posters/last-stand.webp",
    "poster_from": "X-Men: The Last Stand",
-   "pw": 220,
-   "ph": 325,
+   "pw": 262,
+   "ph": 380,
    "places": [
     {
      "c": "fox-xmen",
@@ -3602,6 +3628,32 @@
     {
      "c": "dcu",
      "n": 60,
+     "se": "",
+     "sz": "",
+     "s": null
+    }
+   ]
+  },
+  {
+   "key": "man-of-tomorrow",
+   "kind": "movie",
+   "anim": false,
+   "en": "Man of Tomorrow",
+   "zh": "超人2：明日之子",
+   "date": "2027-07-09",
+   "imdb": "tt37833661",
+   "douban": null,
+   "rt": "m/man_of_tomorrow",
+   "wiki": "Man of Tomorrow (film)",
+   "qid": "Q136089308",
+   "poster": "posters/man-of-tomorrow.webp",
+   "poster_from": "DC",
+   "pw": 500,
+   "ph": 661,
+   "places": [
+    {
+     "c": "dcu",
+     "n": 70,
      "se": "",
      "sz": "",
      "s": null
@@ -4500,7 +4552,7 @@
    "zh": "闪电侠",
    "date": "2014-10-07",
    "imdb": "tt3107288",
-   "douban": null,
+   "douban": "24883222",
    "rt": "tv/the_flash",
    "wiki": "The Flash (2014 TV series)",
    "qid": "Q15711398",
@@ -4552,7 +4604,7 @@
    "zh": "明日传奇",
    "date": "2016-01-21",
    "imdb": "tt4532368",
-   "douban": null,
+   "douban": "26358783",
    "rt": "tv/dcs_legends_of_tomorrow",
    "wiki": "Legends of Tomorrow",
    "qid": "Q19863968",
@@ -4890,7 +4942,7 @@
    "zh": "哥谭",
    "date": "2014-09-22",
    "imdb": "tt3749900",
-   "douban": null,
+   "douban": "25733164",
    "rt": "tv/gotham",
    "wiki": "Gotham (TV series)",
    "qid": "Q15726959",
@@ -6815,7 +6867,7 @@
    "date": "2027-03-26",
    "imdb": "tt32561550",
    "douban": "36889289",
-   "rt": null,
+   "rt": "m/godzilla_x_kong_supernova",
    "wiki": "Godzilla x Kong: Supernova",
    "qid": "Q133820356",
    "poster": "posters/gxk-supernova.webp",
@@ -6866,7 +6918,7 @@
    "zh": "哥斯拉-0.0",
    "date": "2026-11-03",
    "imdb": "tt34384661",
-   "douban": null,
+   "douban": "37100760",
    "rt": "m/godzilla_minus_zero",
    "wiki": "Godzilla Minus Zero",
    "qid": "Q136700760",
@@ -7020,7 +7072,7 @@
    "anim": false,
    "en": "Godzilla 2000",
    "zh": "哥斯拉2000",
-   "date": "1999",
+   "date": "2000-08-18",
    "imdb": "tt0188640",
    "douban": "1307591",
    "rt": "m/godzilla_2000",
@@ -7072,7 +7124,7 @@
    "anim": false,
    "en": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
    "zh": "哥斯拉·摩斯拉·王者基多拉 大怪兽总攻击",
-   "date": "2001-11-03",
+   "date": "2003-08-31",
    "imdb": "tt0279112",
    "douban": "1941150",
    "rt": "m/godzilla-mothra-and-king-ghidorah-giant-monsters-allout-attack",
@@ -8393,6 +8445,32 @@
    ]
   },
   {
+   "key": "hunt-for-gollum",
+   "kind": "movie",
+   "anim": false,
+   "en": "The Lord of the Rings: The Hunt for Gollum",
+   "zh": "指环王：猎捕咕噜",
+   "date": "2027-12-17",
+   "imdb": "tt32328070",
+   "douban": null,
+   "rt": null,
+   "wiki": "The Lord of the Rings: The Hunt for Gollum",
+   "qid": "Q125858982",
+   "poster": "posters/hunt-for-gollum.webp",
+   "poster_from": "Rotten Tomatoes",
+   "pw": 500,
+   "ph": 750,
+   "places": [
+    {
+     "c": "me-jackson",
+     "n": 50,
+     "se": "",
+     "sz": "",
+     "s": null
+    }
+   ]
+  },
+  {
    "key": "fellowship",
    "kind": "movie",
    "anim": false,
@@ -8411,7 +8489,7 @@
    "places": [
     {
      "c": "me-jackson",
-     "n": 50,
+     "n": 60,
      "se": "T.A. 3001–3019",
      "sz": "第三纪元3001–3019年",
      "s": null
@@ -8437,7 +8515,7 @@
    "places": [
     {
      "c": "me-jackson",
-     "n": 60,
+     "n": 70,
      "se": "T.A. 3019",
      "sz": "第三纪元3019年",
      "s": null
@@ -8463,7 +8541,7 @@
    "places": [
     {
      "c": "me-jackson",
-     "n": 70,
+     "n": 80,
      "se": "T.A. 3019–3021",
      "sz": "第三纪元3019–3021年",
      "s": null

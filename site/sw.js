@@ -1,6 +1,6 @@
 // The page contains the entire catalog. Posters are immutable within one build's poster version.
 const ROOT = self.registration.scope;
-const VERSION = "aa3d59bf";
+const VERSION = "70c7e9a7";
 const CACHE = "agamotto-" + VERSION;
 
 async function save(key, response) {

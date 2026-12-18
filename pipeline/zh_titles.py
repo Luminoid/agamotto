@@ -23,6 +23,7 @@ ZH = {
     "wonder-man": "神奇人", "punisher-one-last-kill": "惩罚者：最后一击",
     "fantastic-four-first-steps": "神奇四侠：初露锋芒", "brand-new-day": "蜘蛛侠：崭新之日",
     "visionquest": "幻视任务", "avengers-doomsday": "复仇者联盟5",
+    "avengers-secret-wars": "复仇者联盟6",
     # Marvel Television
     "agent-carter": "特工卡特", "agents-of-shield": "神盾局特工", "daredevil-netflix": "超胆侠",
     "jessica-jones": "杰西卡·琼斯", "luke-cage": "卢克·凯奇", "iron-fist": "铁拳",
@@ -52,6 +53,7 @@ ZH = {
     # DC
     "creature-commandos": "生物突击队", "superman-2025": "超人", "peacemaker": "和平使者",
     "supergirl-2026": "超级少女", "lanterns": "绿灯军团", "clayface": "泥脸",
+    "man-of-tomorrow": "超人2：明日之子",
     "wonder-woman": "神奇女侠", "ww84": "神奇女侠1984", "man-of-steel": "超人：钢铁之躯",
     "bvs": "蝙蝠侠大战超人：正义黎明", "suicide-squad": "X特遣队", "justice-league": "正义联盟",
     "snyder-cut": "扎克·施奈德版正义联盟", "aquaman": "海王", "shazam": "雷霆沙赞！",
@@ -92,4 +94,5 @@ ZH = {
     "starfighter": "星球大战：星际战机",
     "visions": "星球大战：幻境", "ninth-jedi": "星球大战：幻境 第九个绝地武士",
     "gxk-supernova": "哥斯拉大战金刚3：超新星之战",
+    "hunt-for-gollum": "指环王：猎捕咕噜",
 }
